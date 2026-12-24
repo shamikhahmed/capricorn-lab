@@ -456,6 +456,9 @@ ${topbar(null, false)}
     </div>
   </section>
   <section class="section" aria-label="Live Caps"><ul class="tiles">${live.filter((a) => DECKS[a.slug]).map((a) => card(a)).join('')}</ul><ul class="capgrid">${live.filter((a) => !DECKS[a.slug]).map((a) => card(a)).join('')}</ul></section>
+  <section class="section film" aria-labelledby="film-h"><div class="section__head"><div><h2 id="film-h">One phone, one day</h2><p>Eight of the apps, from 06:10 to 22:30. 47 seconds, with music and no voice.</p></div></div>
+    ${['wide', 'tall'].map((k) => `<video class="film__${k}" controls playsinline preload="none" poster="/apps/assets/film/one-day-${k}.webp" width="${k === 'wide' ? 1600 : 810}" height="${k === 'wide' ? 900 : 1440}" aria-label="Film: one phone moves through a day, and each app opens at the hour it is used. Every screen is the real app with made-up data."><source src="/apps/assets/film/one-day-${k}.mp4" type="video/mp4"></video>`).join('')}
+  </section>
   ${retired.length ? `<section class="section" aria-labelledby="retired-h"><div class="section__head"><div><h2 id="retired-h">Retired</h2><p>These still open, but they are not being worked on.</p></div></div><ul class="capgrid capgrid--retired">${retired.map((a) => card(a, true)).join('')}</ul></section>` : ''}
 </main>
 <footer class="foot"><nav class="foot__links" aria-label="Footer"><a href="/">Capricorn OS</a><a href="/stories/">Examples</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/shamikhahmed">GitHub</a></nav><p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p></footer>
@@ -484,6 +487,7 @@ mkdirSync(join(OUT, 'assets', 'icons'), { recursive: true });
 cpSync(join(LAB, 'scripts', 'minisite', 'minisite.css'), join(OUT, 'assets', 'minisite.css'));
 cpSync(join(LAB, 'scripts', 'minisite', 'minisite.js'), join(OUT, 'assets', 'minisite.js'));
 for (const a of APPS) cpSync(join(LAB, 'assets', 'icons', `${a.slug}.svg`), join(OUT, 'assets', 'icons', `${a.slug}.svg`));
+cpSync(join(LAB, 'assets', 'film'), join(OUT, 'assets', 'film'), { recursive: true });
 rmSync(join(OUT, 'assets', 'gallery'), { recursive: true, force: true });
 
 const only = new Set(

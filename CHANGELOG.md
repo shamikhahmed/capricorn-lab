@@ -1,3 +1,9 @@
+## 1.3.0 (2026-12-24)
+
+- The company film, One phone, one day, is on the apps page: a wide cut and a tall one for phones.
+- New VaultCap and PulseCap pictures and example films.
+- Presentation PDFs no longer have a white line at the bottom.
+
 ## 1.2.0 — 2026-12-24
 
 **One object per app.**

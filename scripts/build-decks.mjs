@@ -118,6 +118,9 @@ if (!args.includes('--no-pdf')) {
     await p.evaluate(() => Promise.all([...document.images].map((i) => { i.loading = 'eager'; return i.decode().catch(() => {}); })));
     mkdirSync(PDF, { recursive: true });
     await p.pdf({ path: join(PDF, `${name}.pdf`), width: '1600px', height: '900px', printBackground: true });
+    // Chrome makes the page a hair taller than the slide, which shows as a white line at the bottom. Trim one point; the new text has the same length, so the file's index stays right.
+    const pdf = join(PDF, `${name}.pdf`), raw = readFileSync(pdf, 'latin1');
+    writeFileSync(pdf, raw.replace(/\/MediaBox \[0 0 /g, '/MediaBox [0 1 '), 'latin1');
     await p.close(); srv.close();
     console.log('✓', name);
   }
