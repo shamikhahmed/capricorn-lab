@@ -1,3 +1,13 @@
+## 1.2.0 — 2026-12-24
+
+**One object per app.**
+
+- Every app now has its own crafted object, on the home screen, app pages, stories and presentations.
+- All example stories were rewritten to match the real screens. Invented before and after numbers are gone. New silent films with captions.
+- New presentations for every app and for the company, made by `scripts/build-decks.mjs`. READMEs come from the same words (`scripts/sync-docs.mjs`).
+- New screenshots everywhere, all with sample data.
+- Investor papers rewritten. They described apps that no longer exist.
+
 ## 1.1.0 — 2026-10-14
 
 **Themes, devices, honesty.**

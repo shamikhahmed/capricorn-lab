@@ -110,14 +110,15 @@ function buildLockHTML(mode) {
           <p class="lock-screen__eyebrow">Capricorn Systems</p>
           <h1 class="lock-screen__title">${SYSTEM.name}</h1>
           <p class="lock-screen__tagline">${SYSTEM.tagline}</p>
+          <p class="lock-screen__value">${SYSTEM.value}</p>
           <p class="lock-screen__proof" aria-live="polite">
             <span class="lock-screen__proof-dot" aria-hidden="true"></span>
             <span id="lockBytesProof">0 trackers · 0 third-party requests</span>
           </p>
           <button type="button" class="lock-screen__unlock" id="lockUnlock">
-            ${variant === 'ios' ? 'Enter Capricorn OS' : 'Unlock device'}
+            Enter Capricorn OS
           </button>
-          <p class="lock-screen__hint">${variant === 'ios' ? 'Swipe up or tap Enter' : 'Click Unlock, Enter, or Space'}</p>
+          <p class="lock-screen__hint">${variant === 'ios' ? 'Swipe up or tap Enter' : 'Click Enter, press Enter, or Space'}</p>
           ${iosSwipe}
         </footer>
       </div>

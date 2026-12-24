@@ -237,7 +237,7 @@ function initTour() {
     [22500, () => applySkin('aurora')],
     [26000, () => applySkin('truckart')],
     [29500, () => { applySkin('capricorn-light'); openSystem('privacy'); }],
-    [33000, () => notify({ title: 'Tour over', body: 'Ten themes, fifteen Caps, zero trackers. Explore freely.', icon: 'assets/logo.svg', duration: 6000 })],
+    [33000, () => notify({ title: 'Tour over', body: 'Ten themes, live Caps, zero trackers. Explore freely.', icon: 'assets/logo.svg', duration: 6000 })],
   ];
   steps.forEach(([at, fn]) => setTimeout(fn, at));
 }

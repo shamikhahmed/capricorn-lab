@@ -22,24 +22,23 @@ export function statusBadgeHTML(app) {
 
 export function launchLabel(app) {
   if (app.privateBeta) return 'Private beta — no public install';
-  if (app.wip) return `View ${app.name} on GitHub`;
+  if (app.wip) return `Open ${app.name}`;
   return `Launch ${app.name}`;
 }
 
 export function launchHref(app) {
-  if (app.privateBeta) return 'https://shamikhahmed.github.io/support.html#deefoodie';
+  if (app.privateBeta) return `https://shamikhahmed.github.io/support.html${app.slug === 'deefoodie' ? '#deefoodie' : ''}`;
   return app.wip ? app.pitchUrl || app.url : app.url;
 }
 
 export function secondaryLabel(app) {
   if (app.privateBeta) return 'Support';
-  if (app.wip) return 'Repository';
-  return 'Pitch deck';
+  return app.github ? 'GitHub' : 'Support';
 }
 
 export function secondaryHref(app) {
   if (app.privateBeta) return 'https://shamikhahmed.github.io/support.html';
-  return app.pitchUrl || app.url || 'https://shamikhahmed.github.io/support.html';
+  return app.github || 'https://shamikhahmed.github.io/support.html';
 }
 
 /** App screenshot matching the active theme (dark skins get the dark capture when one exists). */

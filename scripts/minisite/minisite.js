@@ -206,4 +206,20 @@
     }));
     search?.addEventListener('input', apply);
   }
+
+  /* ── sticky Open / Install CTA (mobile) ── */
+  const openBtn = document.querySelector('.hero__cta .btn--fill') || document.querySelector('.top__cta');
+  if (document.body.dataset.app && openBtn?.href && !document.querySelector('.cta-dock')) {
+    const dock = document.createElement('div');
+    dock.className = 'cta-dock';
+    dock.setAttribute('role', 'region');
+    dock.setAttribute('aria-label', 'Open the app');
+    const name = document.body.dataset.repo || 'the app';
+    dock.innerHTML =
+      `<a class="btn btn--fill" href="${openBtn.getAttribute('href')}">Open ${name}</a>` +
+      `<a class="btn btn--ghost" href="#install">Install</a>`;
+    document.body.appendChild(dock);
+    // One Open button at a time: the bar arrives once the one in the picture has scrolled away.
+    if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => { dock.hidden = e.isIntersecting; }).observe(openBtn);
+  }
 })();

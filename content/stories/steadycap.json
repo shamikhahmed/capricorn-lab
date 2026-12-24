@@ -8,77 +8,57 @@
       "name": "Bilal Khan",
       "age": 34,
       "city": "Karachi, Pakistan",
-      "goal": "A daily recovery routine he can keep without guilt",
+      "goal": "A daily routine while he quits smoking",
       "headline": "How Bilal rebuilt a quiet morning routine",
-      "summary": "Bilal works late warehouse shifts in Karachi. Dawn check-ins on iPhone, craving forecast on a shared iPad at lunch, journal and SOS on laptop and phone at night — never scored, never shamed, always fictional.",
+      "summary": "Bilal works late shifts and is quitting. He wants a log without a lecture.",
       "day": [
         {
           "time": "06:40",
-          "title": "Wake check-in",
-          "text": "Still half-asleep in the dark kitchen, Bilal opens Today on his iPhone and marks how the night went — no streak banner, no red shame, just a quiet tick before the bus.",
+          "title": "Before the bus",
+          "text": "Half awake, Bilal opens Today and marks how the night went. Strong, okay, hard or slipped.",
           "shot": "bilal/01-iphone",
           "device": "iphone",
-          "alt": "Bilal’s Today screen on iPhone at dawn"
+          "alt": "Before the bus: SteadyCap on iPhone"
         },
         {
           "time": "07:05",
-          "title": "Medicine list",
-          "text": "He scrolls the medicine list on the same phone and ticks morning meds while the kettle boils, then drops the phone in his pocket and locks the door.",
+          "title": "How far already",
+          "text": "His page shows the days, the money kept, and the cravings he got through.",
           "shot": "bilal/02-iphone",
           "device": "iphone",
-          "alt": "Medicine tracker on Bilal’s phone"
+          "alt": "How far already: SteadyCap on iPhone"
         },
         {
           "time": "13:20",
-          "title": "Craving forecast",
-          "text": "On warehouse break he borrows the shared iPad and opens the craving forecast — a hard window flagged for late afternoon, so he texts his sponsor a simple “watching it.”",
+          "title": "What is healing",
+          "text": "On his break he reads what usually changes with time. The app says it is an estimate, not a measurement.",
           "shot": "bilal/03-ipad",
           "device": "ipad",
-          "alt": "Craving forecast on iPad"
+          "alt": "What is healing: SteadyCap on iPad"
         },
         {
           "time": "18:45",
-          "title": "Journal on the laptop",
-          "text": "At home he types three honest lines on his laptop while tea cools — private, on-device, nobody scoring the words.",
+          "title": "Three honest lines",
+          "text": "At home he writes three lines in the journal. They stay on his laptop.",
           "shot": "bilal/04-mac",
           "device": "mac",
-          "alt": "Journal entry on laptop"
+          "alt": "Three honest lines: SteadyCap on laptop"
         },
         {
           "time": "21:10",
-          "title": "SOS contacts",
-          "text": "Before bed he opens SOS on the phone and confirms his brother and sponsor are still one tap away, names readable, no scavenger hunt through contacts.",
+          "title": "A hard minute",
+          "text": "SOS starts with one slow breath. Then the next step, one at a time.",
           "shot": "bilal/05-iphone",
           "device": "iphone",
-          "alt": "SOS contacts on phone"
+          "alt": "A hard minute: SteadyCap on iPhone"
         },
         {
           "time": "22:00",
           "title": "Quiet close",
-          "text": "Laptop stays on the desk with Today closed. He missed one tick at lunch; the app does not punish him for it.",
+          "text": "He missed one tick at lunch. The app does not scold him for it.",
           "shot": "bilal/06-mac",
           "device": "mac",
-          "alt": "SteadyCap on laptop evening"
-        }
-      ],
-      "before": [
-        {
-          "label": "Mornings he skipped logging",
-          "value": "4 / week"
-        },
-        {
-          "label": "Panic without a plan",
-          "value": "Often"
-        }
-      ],
-      "after": [
-        {
-          "label": "Mornings logged",
-          "value": "6 / week"
-        },
-        {
-          "label": "SOS plan ready",
-          "value": "1 tap"
+          "alt": "Quiet close: SteadyCap on laptop"
         }
       ],
       "video": {
@@ -86,7 +66,7 @@
         "webm": "bilal/story.webm",
         "vtt": "bilal/story.vtt",
         "poster": "bilal/poster.jpg",
-        "transcript": "Bilal checks in on iPhone at dawn, ticks meds, reads a craving forecast on iPad, journals on laptop, confirms SOS contacts, and closes the day without guilt. Fictional sample data throughout."
+        "transcript": "Before the bus. Half awake, Bilal opens Today and marks how the night went. Strong, okay, hard or slipped. How far already. His page shows the days, the money kept, and the cravings he got through. What is healing. On his break he reads what usually changes with time. The app says it is an estimate, not a measurement. Three honest lines. At home he writes three lines in the journal. They stay on his laptop. A hard minute. SOS starts with one slow breath. Then the next step, one at a time. Quiet close. He missed one tick at lunch. The app does not scold him for it."
       },
       "features_used": [
         "sos-crisis-flow",
@@ -104,69 +84,49 @@
       "name": "Priya Sharma",
       "age": 47,
       "city": "Toronto, Canada",
-      "goal": "A medicine schedule she can show at clinic visits",
-      "headline": "How Priya keeps her father’s meds readable",
-      "summary": "Priya cares for her father between work calls. Phone for quick ticks, tablet for the full schedule at appointments, laptop for export before the next visit — all fictional sample data.",
+      "goal": "Her own quit plan, ready for the clinic",
+      "headline": "How Priya shows the nurse her progress",
+      "summary": "Priya is on nicotine patches. She keeps a short daily log and takes it to her appointments.",
       "day": [
         {
           "time": "08:15",
-          "title": "Morning ticks",
-          "text": "While toast browns, Priya opens the medicine tracker on her iPhone and ticks Dad’s morning pills in the order the clinic printed — large enough to read without glasses.",
+          "title": "Morning tick",
+          "text": "While the toast browns, Priya marks her own morning patch as taken.",
           "shot": "priya/01-iphone",
           "device": "iphone",
-          "alt": "Priya’s medicine list on iPhone"
+          "alt": "Morning tick: SteadyCap on iPhone"
         },
         {
           "time": "11:00",
-          "title": "Clinic preview",
-          "text": "In the waiting room she flips to the iPad so the nurse can see the full day schedule without flipping through a paper pad full of crossed-out times.",
+          "title": "Shown at the clinic",
+          "text": "At her appointment she opens her page on the iPad and the nurse sees the whole stretch.",
           "shot": "priya/02-ipad",
           "device": "ipad",
-          "alt": "Full schedule on iPad"
+          "alt": "Shown at the clinic: SteadyCap on iPad"
         },
         {
           "time": "14:30",
-          "title": "Notes after the visit",
-          "text": "Back home she journals what the doctor said on her laptop — dose change, next bloodwork date — while it is still fresh, still private on the device.",
+          "title": "While it is fresh",
+          "text": "Back home she writes down what the nurse said.",
           "shot": "priya/03-mac",
           "device": "mac",
-          "alt": "Journal on laptop"
+          "alt": "While it is fresh: SteadyCap on laptop"
         },
         {
           "time": "19:00",
-          "title": "Evening meds",
-          "text": "Evening ticks happen on the phone again; she stands at the counter and clears each row before dinner, no scavenger hunt through blister packs.",
+          "title": "After dinner",
+          "text": "A one-tap check-in at the kitchen counter.",
           "shot": "priya/04-iphone",
           "device": "iphone",
-          "alt": "Evening meds on phone"
+          "alt": "After dinner: SteadyCap on iPhone"
         },
         {
           "time": "21:30",
-          "title": "Tomorrow’s plan",
-          "text": "Before her brother visits she leaves Tomorrow open on the laptop so he can glance the plan without asking Dad to “remember everything.”",
+          "title": "Tomorrow",
+          "text": "Today will start again in the morning, with nothing to catch up on.",
           "shot": "priya/05-mac",
           "device": "mac",
-          "alt": "Tomorrow plan on laptop"
-        }
-      ],
-      "before": [
-        {
-          "label": "Clinic questions unanswered",
-          "value": "Most visits"
-        },
-        {
-          "label": "Med list on paper scraps",
-          "value": "3 pads"
-        }
-      ],
-      "after": [
-        {
-          "label": "Clinic questions answered",
-          "value": "From one screen"
-        },
-        {
-          "label": "Shared list",
-          "value": "On device"
+          "alt": "Tomorrow: SteadyCap on laptop"
         }
       ],
       "video": {
@@ -174,13 +134,13 @@
         "webm": "priya/story.webm",
         "vtt": "priya/story.vtt",
         "poster": "priya/poster.jpg",
-        "transcript": "Priya ticks meds on iPhone, shows the schedule on iPad at clinic, journals on laptop, and closes the evening on phone. Fictional."
+        "transcript": "Morning tick. While the toast browns, Priya marks her own morning patch as taken. Shown at the clinic. At her appointment she opens her page on the iPad and the nurse sees the whole stretch. While it is fresh. Back home she writes down what the nurse said. After dinner. A one-tap check-in at the kitchen counter. Tomorrow. Today will start again in the morning, with nothing to catch up on."
       },
       "features_used": [
         "medicine-tracker",
         "journal-check-ins"
       ],
-      "quote": "His pills are in one list now.",
+      "quote": "It is all on one page.",
       "fictional": true,
       "needs": [
         "health"
@@ -191,69 +151,49 @@
       "name": "Hamza Ali",
       "age": 22,
       "city": "Islamabad, Pakistan",
-      "goal": "Gentle streaks and a support contact when stress spikes",
+      "goal": "Staying smoke-free through exams",
       "headline": "How Hamza stays steady through exam week",
-      "summary": "Hamza is a student who hates streak shaming. He checks in on his phone, uses Knowledge on a shared iPad at the hostel, and keeps SOS on the laptop he studies on.",
+      "summary": "Hamza is a student. He missed a day, and the app did not mind.",
       "day": [
         {
           "time": "09:30",
-          "title": "Quick check-in",
-          "text": "Between classes Hamza opens Today on his phone — he missed yesterday during a midterm, and the screen does not turn red or lecture him about streaks.",
+          "title": "Missed yesterday",
+          "text": "Hamza missed a day during exams. Today opens the same as always.",
           "shot": "hamza/01-iphone",
           "device": "iphone",
-          "alt": "Hamza Today on iPhone"
+          "alt": "Missed yesterday: SteadyCap on iPhone"
         },
         {
           "time": "15:00",
-          "title": "Learn something small",
-          "text": "On the hostel iPad he reads a short Knowledge card about sleep debt, bookmarks nothing flashy, just something he can try tonight without buying a course.",
+          "title": "Read one thing",
+          "text": "On the hostel iPad he reads one short article about why nicotine is hard to quit.",
           "shot": "hamza/02-ipad",
           "device": "ipad",
-          "alt": "Knowledge on iPad"
+          "alt": "Read one thing: SteadyCap on iPad"
         },
         {
           "time": "20:15",
-          "title": "Study laptop, SOS ready",
-          "text": "His study laptop stays open to SOS while he revises; roommate is the contact. Knowing the button exists is half the calm.",
+          "title": "Ready if needed",
+          "text": "SOS sits in the sidebar while he studies. Knowing it is there helps.",
           "shot": "hamza/03-mac",
           "device": "mac",
-          "alt": "SOS on laptop"
+          "alt": "Ready if needed: SteadyCap on laptop"
         },
         {
           "time": "23:40",
-          "title": "One line journal",
-          "text": "In bed he writes one honest sentence on the phone journal — exam dread, not a performance — then locks the screen.",
+          "title": "One line",
+          "text": "In bed he writes one honest sentence.",
           "shot": "hamza/04-iphone",
           "device": "iphone",
-          "alt": "Journal on phone"
+          "alt": "One line: SteadyCap on iPhone"
         },
         {
           "time": "00:10",
-          "title": "Close the day",
-          "text": "He puts the phone face-down. The app does not nag him for a second check-in or a perfect week.",
+          "title": "Phone down",
+          "text": "No second reminder, no perfect week to protect.",
           "shot": "hamza/05-iphone",
           "device": "iphone",
-          "alt": "SteadyCap closed quietly"
-        }
-      ],
-      "before": [
-        {
-          "label": "Nights he spiralled alone",
-          "value": "2 / week"
-        },
-        {
-          "label": "Knew who to call",
-          "value": "Unclear"
-        }
-      ],
-      "after": [
-        {
-          "label": "Nights with a check-in",
-          "value": "Most"
-        },
-        {
-          "label": "SOS contact",
-          "value": "Saved"
+          "alt": "Phone down: SteadyCap on iPhone"
         }
       ],
       "video": {
@@ -261,7 +201,7 @@
         "webm": "hamza/story.webm",
         "vtt": "hamza/story.vtt",
         "poster": "hamza/poster.jpg",
-        "transcript": "Hamza checks in on phone, reads Knowledge on iPad, keeps SOS on laptop, journals once. Fictional exam-week sample."
+        "transcript": "Missed yesterday. Hamza missed a day during exams. Today opens the same as always. Read one thing. On the hostel iPad he reads one short article about why nicotine is hard to quit. Ready if needed. SOS sits in the sidebar while he studies. Knowing it is there helps. One line. In bed he writes one honest sentence. Phone down. No second reminder, no perfect week to protect."
       },
       "features_used": [
         "no-streak-guilt",

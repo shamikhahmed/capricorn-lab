@@ -50,6 +50,6 @@ if (existsSync(join(LAB, 'assets/og.png'))) {
 }
 
 // Perfection Loop v3 §10.2 — mini-sites into hub /apps/<slug>/
-sh('node scripts/build-minisites.mjs');
+if (!process.argv.includes('--front')) sh('node scripts/build-minisites.mjs'); // --front: only the front page
 
 console.log('Deploy copy complete →', HUB);

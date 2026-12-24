@@ -10,67 +10,47 @@
       "city": "Karachi, Pakistan",
       "goal": "Family recipes for grandchildren",
       "headline": "How Nani saved the recipes that lived in her head",
-      "summary": "Shahida dictates on phone with her granddaughter, browses the book on iPad, edits on laptop.",
+      "summary": "Shahida’s recipes move from memory to a book the whole family can open.",
       "day": [
         {
           "time": "10:00",
-          "title": "Add a recipe",
-          "text": "With her granddaughter’s help Shahida captures a masala recipe on the phone — measures that lived only in her hands finally have a page.",
+          "title": "A page of its own",
+          "text": "The masala Shahida has always made by hand gets a page: ingredients, steps, and her granddaughter’s note underneath.",
           "shot": "shahida/01-iphone",
           "device": "iphone",
-          "alt": "Add recipe"
+          "alt": "A page of its own: CookCap on iPhone"
         },
         {
           "time": "15:00",
-          "title": "Book on iPad",
-          "text": "iPad cookbook browse in the afternoon; she finds last week’s daal and smiles at her own voice notes.",
+          "title": "The chapters",
+          "text": "On the iPad she turns through the chapters like a printed book, and stops at the Eid ones.",
           "shot": "shahida/02-ipad",
           "device": "ipad",
-          "alt": "Cookbook"
+          "alt": "The chapters: CookCap on iPad"
         },
         {
           "time": "19:00",
-          "title": "Laptop edit",
-          "text": "Laptop chapter edit tidies titles so the grandkids can find “Eid pulao” without calling her mid-stir.",
+          "title": "Find it without calling",
+          "text": "On the laptop her grandson looks through the contents and finds the dish himself. No phone call mid-stir.",
           "shot": "shahida/03-mac",
           "device": "mac",
-          "alt": "Edit"
+          "alt": "Find it without calling: CookCap on laptop"
         },
         {
           "time": "20:00",
-          "title": "Family profiles",
-          "text": "Family profiles on the laptop mark who likes less chilli; the book becomes usable, not just archived.",
+          "title": "Who eats what",
+          "text": "Each family profile holds likes and allergies, so the book warns before the wrong nut goes in.",
           "shot": "shahida/04-mac",
           "device": "mac",
-          "alt": "Family"
+          "alt": "Who eats what: CookCap on laptop"
         },
         {
           "time": "20:30",
-          "title": "Phone",
-          "text": "Phone shows tonight’s dish. The masala finally has a page, and dinner has a plan.",
+          "title": "The week",
+          "text": "Seven dinners, one row each. Hers is Friday.",
           "shot": "shahida/05-iphone",
           "device": "iphone",
-          "alt": "Tonight"
-        }
-      ],
-      "before": [
-        {
-          "label": "Recipes only in memory",
-          "value": "Most"
-        },
-        {
-          "label": "Grandkids could cook them",
-          "value": "No"
-        }
-      ],
-      "after": [
-        {
-          "label": "Recipes written",
-          "value": "In book"
-        },
-        {
-          "label": "Shared on device",
-          "value": "Yes"
+          "alt": "The week: CookCap on iPhone"
         }
       ],
       "video": {
@@ -78,7 +58,7 @@
         "webm": "shahida/story.webm",
         "vtt": "shahida/story.vtt",
         "poster": "shahida/poster.jpg",
-        "transcript": "Shahida captures on phone, browses on iPad, edits on laptop. Fictional."
+        "transcript": "A page of its own. The masala Shahida has always made by hand gets a page: ingredients, steps, and her granddaughter’s note underneath. The chapters. On the iPad she turns through the chapters like a printed book, and stops at the Eid ones. Find it without calling. On the laptop her grandson looks through the contents and finds the dish himself. No phone call mid-stir. Who eats what. Each family profile holds likes and allergies, so the book warns before the wrong nut goes in. The week. Seven dinners, one row each. Hers is Friday."
       },
       "features_used": [
         "family-cookbook",
@@ -98,67 +78,47 @@
       "city": "London, UK",
       "goal": "Weeknight meal plan that survives 8pm",
       "headline": "How Rohan meal-plans without heroics",
-      "summary": "Rohan plans on laptop Sunday, cooks from phone, shops from iPad list.",
+      "summary": "Rohan plans on Sunday, shops once, and cooks one step at a time.",
       "day": [
         {
           "time": "11:00",
           "title": "Sunday plan",
-          "text": "Sunday laptop meal plan — five dinners that survive an 8pm arrival, not a fantasy chef schedule.",
+          "text": "Rohan plans the week on his laptop. Seven rows, no fantasy chef schedule.",
           "shot": "rohan/01-mac",
           "device": "mac",
-          "alt": "Meal plan"
+          "alt": "Sunday plan: CookCap on laptop"
         },
         {
           "time": "18:30",
-          "title": "Phone cook",
-          "text": "Phone recipe on the counter while he cooks; steps big enough to read with wet hands.",
+          "title": "One step at a time",
+          "text": "Cook mode shows a single step in large type, readable from across the counter.",
           "shot": "rohan/02-iphone",
           "device": "iphone",
-          "alt": "Recipe"
+          "alt": "One step at a time: CookCap on iPhone"
         },
         {
           "time": "19:40",
-          "title": "iPad shop",
-          "text": "iPad shopping list on the walk to the shop; Tuesday still has a dinner because the list existed.",
+          "title": "One list",
+          "text": "The plan becomes a shopping list, and the iPad comes along to the shop.",
           "shot": "rohan/03-ipad",
           "device": "ipad",
-          "alt": "Shopping"
+          "alt": "One list: CookCap on iPad"
         },
         {
           "time": "20:30",
-          "title": "Laptop tweak",
-          "text": "Laptop tweak for next week — swap one night, keep the spine of the plan intact.",
+          "title": "Change Thursday",
+          "text": "A late meeting appears. He swaps one dinner and leaves the rest alone.",
           "shot": "rohan/04-mac",
           "device": "mac",
-          "alt": "Tweak"
+          "alt": "Change Thursday: CookCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Phone",
-          "text": "Phone tomorrow reminder. Takeaway is a choice now, not the default.",
+          "title": "What is tonight",
+          "text": "The phone answers the only question left at eight o’clock.",
           "shot": "rohan/05-iphone",
           "device": "iphone",
-          "alt": "Tomorrow"
-        }
-      ],
-      "before": [
-        {
-          "label": "Takeaway default",
-          "value": "4 / week"
-        },
-        {
-          "label": "Shopping chaos",
-          "value": "Yes"
-        }
-      ],
-      "after": [
-        {
-          "label": "Cooked nights",
-          "value": "5 / week"
-        },
-        {
-          "label": "List",
-          "value": "Ready"
+          "alt": "What is tonight: CookCap on iPhone"
         }
       ],
       "video": {
@@ -166,7 +126,7 @@
         "webm": "rohan/story.webm",
         "vtt": "rohan/story.vtt",
         "poster": "rohan/poster.jpg",
-        "transcript": "Rohan plans on laptop, cooks on phone, shops on iPad. Fictional."
+        "transcript": "Sunday plan. Rohan plans the week on his laptop. Seven rows, no fantasy chef schedule. One step at a time. Cook mode shows a single step in large type, readable from across the counter. One list. The plan becomes a shopping list, and the iPad comes along to the shop. Change Thursday. A late meeting appears. He swaps one dinner and leaves the rest alone. What is tonight. The phone answers the only question left at eight o’clock."
       },
       "features_used": [
         "shopping-list",
@@ -186,67 +146,47 @@
       "city": "Islamabad, Pakistan",
       "goal": "Learning to cook with a shopping list",
       "headline": "How Mariam went from recipes to a real list",
-      "summary": "Mariam saves recipes on phone, studies on iPad, builds the shopping list on laptop.",
+      "summary": "Mariam is learning to cook. She reads first, buys once, and finishes the dish.",
       "day": [
         {
           "time": "09:00",
-          "title": "Save recipe",
-          "text": "Mariam saves a recipe on her phone between classes — wanting to cook is easy; remembering which tab is hard.",
+          "title": "Keep this one",
+          "text": "Mariam opens a recipe between classes and marks it as a favourite.",
           "shot": "mariam/01-iphone",
           "device": "iphone",
-          "alt": "Save"
+          "alt": "Keep this one: CookCap on iPhone"
         },
         {
           "time": "14:00",
-          "title": "iPad study",
-          "text": "iPad study of the same recipe: mise en place notes she will actually follow tonight.",
+          "title": "Read it first",
+          "text": "On the iPad she reads the whole recipe once before touching a pan. Prep time, cook time, level.",
           "shot": "mariam/02-ipad",
           "device": "ipad",
-          "alt": "Study"
+          "alt": "Read it first: CookCap on iPad"
         },
         {
           "time": "18:00",
-          "title": "Laptop list",
-          "text": "Laptop shopping list turns the recipe into ingredients she can buy once, not improvise three times.",
+          "title": "Buy it once",
+          "text": "The ingredients go on one shopping list instead of three trips.",
           "shot": "mariam/03-mac",
           "device": "mac",
-          "alt": "List"
+          "alt": "Buy it once: CookCap on laptop"
         },
         {
           "time": "19:00",
-          "title": "Cook phone",
-          "text": "Phone propped while cooking; she finishes the dish instead of abandoning it mid-scroll.",
+          "title": "Step by step",
+          "text": "The phone leans on the kettle in cook mode. She finishes the dish.",
           "shot": "mariam/04-iphone",
           "device": "iphone",
-          "alt": "Cook"
+          "alt": "Step by step: CookCap on iPhone"
         },
         {
           "time": "20:30",
-          "title": "Laptop notes",
-          "text": "Laptop notes for next time — salt, timing, what to skip. The list was half the cooking.",
+          "title": "Next time",
+          "text": "She reads the page again on her laptop and already knows what she would change.",
           "shot": "mariam/05-mac",
           "device": "mac",
-          "alt": "Notes"
-        }
-      ],
-      "before": [
-        {
-          "label": "Abandoned recipes",
-          "value": "Many"
-        },
-        {
-          "label": "Shopping",
-          "value": "Improvised"
-        }
-      ],
-      "after": [
-        {
-          "label": "Recipes tried",
-          "value": "Weekly"
-        },
-        {
-          "label": "List",
-          "value": "Complete"
+          "alt": "Next time: CookCap on laptop"
         }
       ],
       "video": {
@@ -254,7 +194,7 @@
         "webm": "mariam/story.webm",
         "vtt": "mariam/story.vtt",
         "poster": "mariam/poster.jpg",
-        "transcript": "Mariam learns across phone, iPad, laptop. Fictional."
+        "transcript": "Keep this one. Mariam opens a recipe between classes and marks it as a favourite. Read it first. On the iPad she reads the whole recipe once before touching a pan. Prep time, cook time, level. Buy it once. The ingredients go on one shopping list instead of three trips. Step by step. The phone leans on the kettle in cook mode. She finishes the dish. Next time. She reads the page again on her laptop and already knows what she would change."
       },
       "features_used": [
         "family-cookbook",

@@ -28,7 +28,7 @@ function appPanelHTML(app) {
   const highlights = app.highlights.map((h) => `<span>${h}</span>`).join('');
   const features = app.features.map((f) => `<li>${f}</li>`).join('');
 
-  const hasShot = Boolean(app.screenshot) && !app.wip && !app.privateBeta;
+  const hasShot = Boolean(app.screenshot) && (!app.wip || app.privateBeta);
   const deviceInner = hasShot
     ? `<img class="device-preview__shot" src="${screenshotFor(app)}" alt="${app.name} app screenshot" loading="lazy">`
     : `<div class="device-preview__status" aria-hidden="true"><span>9:41</span><span class="device-preview__sig"></span></div>
@@ -64,8 +64,9 @@ function appPanelHTML(app) {
             <a class="app-launch${app.wip || app.privateBeta ? ' app-launch--wip' : ''}" href="${href}" ${app.privateBeta ? '' : 'target="_blank" rel="noopener"'}>
               <img src="${app.icon}" alt="" width="20" height="20"> ${launch}
             </a>
-            <a class="app-secondary" href="/apps/${app.slug}/" target="_blank" rel="noopener">Website</a>
+            <a class="app-secondary" href="/apps/${app.slug}/#install" target="_blank" rel="noopener">Install guide</a>
             <a class="app-secondary" href="/apps/${app.slug}/#who-h" target="_blank" rel="noopener">Example stories</a>
+            <a class="app-secondary" href="/apps/${app.slug}/" target="_blank" rel="noopener">Website</a>
             <a class="app-secondary" href="${secHref}" target="_blank" rel="noopener">${secLabel}</a>
           </div>
         </div>
@@ -200,7 +201,7 @@ function applicationsHTML() {
         <ul class="app-card__features">${a.features.map((f) => `<li>${f}</li>`).join('')}</ul>
         <div class="app-card__actions">
           <button type="button" class="app-card__open" data-open-app="${a.slug}">Open</button>
-          <a href="${launchHref(a)}" ${a.privateBeta ? '' : 'target="_blank" rel="noopener"'} class="app-card__launch">${a.privateBeta ? 'Private beta' : a.wip ? 'GitHub ↗' : 'Launch PWA ↗'}</a>
+          <a href="${launchHref(a)}" ${a.privateBeta ? '' : 'target="_blank" rel="noopener"'} class="app-card__launch">${a.privateBeta ? 'Private beta' : a.wip ? 'Open ↗' : 'Launch PWA ↗'}</a>
         </div>
       </div>
     </article>
@@ -209,8 +210,8 @@ function applicationsHTML() {
   return `
     <div class="sys-panel sys-panel--apps">
       <header class="apps-header">
-        <h2>Applications</h2>
-        <p>${APPS.filter((a) => !a.privateBeta).length} live Cap apps + DeeFoodie private beta. Open a card for details, then launch the PWA or open its website.</p>
+        <h2>Browse Caps</h2>
+        <p>${APPS.filter((a) => !a.privateBeta && !a.wip).length} live Caps, plus two in private beta. Open a card, then Launch the PWA — install takes about 30 seconds.</p>
       </header>
       <div class="apps-grid">${cards}</div>
     </div>

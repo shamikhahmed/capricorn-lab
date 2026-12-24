@@ -17,7 +17,7 @@
  * device-framed scrollable gallery (iPhone · iPad · Mac, Light · Dark, lightbox), "every screen"
  * tour, measured privacy, install guide, FAQ, latest release. No third-party requests, no frameworks.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
@@ -28,6 +28,9 @@ import {
   renderWhoUses,
   renderStoriesIndex,
 } from './minisite/stories-build.mjs';
+import { DESC, DISCLAIMER, PRIVACY } from './minisite/facts.mjs';
+import { DECKS } from './minisite/deck-copy.mjs';
+import { writeSitePages } from './minisite/site-pages.mjs';
 
 const LAB = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(LAB, 'content');
@@ -43,54 +46,6 @@ const REPO = {
   carcap: 'CarCap', cookcap: 'CookCap', deefoodie: 'DeeFoodieApp',
 };
 
-/* ── Approved copy (DECISIONS.md §4.1 / §4.2) ─────────────────────────── */
-
-const DESC = {
-  carcap: 'Service, fuel and documents for your cars.',
-  cookcap: 'Your family cookbook, kept like a real book.',
-  deefoodie: 'A private journal of where you eat in Karachi.',
-  deeponycap: 'Track your collection, shelves and wishlist.',
-  ideacap: 'Capture ideas by voice or text. They stay on your device.',
-  ledgercap: 'Track your PSX stocks and mutual funds in one place.',
-  masterycap: 'Learn trading and software step by step, in English or Roman Urdu.',
-  pulsecap: 'Plan, log and track your training. Works offline.',
-  scentcap: 'Your fragrance collection, and what to wear today.',
-  soulcap: 'Quiet tools to steady yourself. Not therapy.',
-  steadycap: 'Routines, medicines and support for recovery.',
-  travelcap: 'Trips, tickets and travel documents in one place.',
-  vaultcap: 'Everything you own, encrypted on your device.',
-};
-
-const DISCLAIMER = {
-  soulcap: "SoulCap offers self-help tools. It isn't therapy, medical advice, a diagnosis or a crisis service.",
-  steadycap: "SteadyCap helps you keep track of routines and cravings. It isn't medical advice. Follow your doctor's or pharmacist's instructions for any medicine.",
-  pulsecap: 'PulseCap gives general training guidance, not medical advice. Stop and get medical help if you feel pain, dizziness or chest discomfort.',
-  ledgercap: 'LedgerCap is for tracking and education. Prices may be delayed or indicative. Nothing here is investment advice.',
-  masterycap: 'MasteryCap is educational. Nothing here is financial advice. Certificates are self-issued and not accredited.',
-  vaultcap: "Your vault is encrypted on this device with your PIN. If you forget it, your data can't be recovered — keep an export somewhere safe.",
-  cookcap: 'Nutrition values are estimates.',
-  travelcap: 'Always check official sources for visas, entry rules and flight times.',
-  scentcap: "Brand names belong to their owners. ScentCap isn't affiliated with any fragrance house.",
-  deeponycap: "DeePonyCap is an independent collection tracker and isn't affiliated with or endorsed by any toy company.",
-};
-
-/** Privacy, from each app's own privacy page (what may leave the device, and when). */
-const PRIVACY = {
-  vaultcap: { stays: 'Accounts, cards, documents, family profiles and backups — encrypted with AES-256-GCM before they are saved.', network: [['Nothing by default', 'Optional Smart Import parsing goes to a Capricorn Cloudflare Worker only if you turn it on in Settings → Import.']] },
-  pulsecap: { stays: 'Workouts, plans, PRs, body measurements, progress photos and nutrition.', network: [['Nothing for your data', 'Optional voice logging uses your browser’s speech service, which may process audio — type instead if you prefer.']] },
-  steadycap: { stays: 'Routines, medicines, check-ins, journal and recovery timelines.', network: [['Nothing', 'No sync server, no analytics — SOS works offline.']] },
-  ledgercap: { stays: 'Holdings, transactions, watchlists, notes and settings.', network: [['Capricorn price Worker', 'Ticker queries for indicative PSX, fund, FX and news data when you open market screens. Your portfolio is never sent.']] },
-  deeponycap: { stays: 'Your catalog, series, shelf photos, wishlist and backups.', network: [['Nothing', 'Photos stay in this browser’s storage on your device.']] },
-  scentcap: { stays: 'Bottles, wear log, notes, layering combos and photos you add.', network: [['Open-Meteo', 'A city or your location — only after you enter a city or tap “Use my location” — for weather-aware picks.'], ['Optional catalog search', 'Search words, only when you look up a bottle.']] },
-  soulcap: { stays: 'Check-ins, journal, people map, techniques and favourites.', network: [['Nothing', 'The app makes no third-party requests. Help numbers ship inside the app.']] },
-  travelcap: { stays: 'Trips, tickets, documents, budgets, packing lists and memories.', network: [['Nominatim (OpenStreetMap)', 'Place and hotel searches you type.'], ['OpenStreetMap tiles', 'Map images for your stamps map.'], ['Open-Meteo', 'Weather for packing hints.'], ['AviationStack (optional)', 'Flight lookups — only with your own key.']] },
-  masterycap: { stays: 'Progress, quiz answers, records and certificates.', network: [['Nothing', 'No third-party learning APIs.']] },
-  ideacap: { stays: 'Notes, recordings, tags, summaries, folders and reminders.', network: [['Nothing by default', 'Voice is transcribed on the device when your phone supports it. On the web you type.']] },
-  carcap: { stays: 'Vehicles, service log, fuel entries and documents.', network: [['Nothing', 'CarCap makes no network calls for your data.']] },
-  cookcap: { stays: 'Your cookbook, favourites, notes, shopping list, meal plan and profiles.', network: [['Nothing', 'Recipes and pictures ship with the app.']] },
-  deefoodie: { stays: 'Visits, photos, ratings and collections on your devices.', network: [['Private beta sync', 'Between invited devices only. Details in the beta privacy notice you receive with your invite.']] },
-};
-
 /** App-specific FAQ (shared ones are added for every app). */
 const FAQ = {
   vaultcap: [['What if I forget my PIN?', DISCLAIMER.vaultcap], ['Can my family use it?', 'Yes — family vault profiles keep each person’s records separate and encrypted.']],
@@ -99,7 +54,7 @@ const FAQ = {
   ledgercap: [['Are prices live?', 'Prices are indicative and may be delayed. ' + DISCLAIMER.ledgercap], ['Does it support Urdu?', 'Yes — English, اردو and Roman Urdu, in Settings → General.']],
   deeponycap: [['Is it affiliated with a toy brand?', DISCLAIMER.deeponycap], ['Can I export my collection?', 'Yes — a full backup or a CSV, from Settings.']],
   scentcap: [['Is ScentCap affiliated with perfume brands?', DISCLAIMER.scentcap], ['How does it pick today’s scent?', 'Rules that use your wardrobe, what you wore recently and — if you allow it — the weather.']],
-  soulcap: [['Is SoulCap therapy?', DISCLAIMER.soulcap], ['What if I need help now?', 'Open Help from any screen for region-aware crisis numbers. If you are in danger, call your local emergency number.']],
+  soulcap: [['Is SoulCap therapy?', DISCLAIMER.soulcap], ['What if I need help now?', 'Open Help from any screen for calming steps and your own safety plan. SoulCap has no phone numbers. If you are in danger, call your local emergency number.']],
   travelcap: [['Can I book flights in TravelCap?', 'No. TravelCap organises trips you have booked. ' + DISCLAIMER.travelcap], ['Can I lock my documents?', 'Yes — an optional app lock protects your travel documents.']],
   masterycap: [['Are the certificates accredited?', DISCLAIMER.masterycap], ['Which languages?', 'English and Roman Urdu, switchable in every lesson.']],
   ideacap: [['Is my voice sent to the cloud?', 'Not by IdeaCap. Native apps transcribe on the device; on the web you type your idea.'], ['Can I organise ideas?', 'Yes — folders, tags and soft reminders.']],
@@ -194,13 +149,60 @@ function viewportCrop(file, device, hint) {
   return ['-crop', '0', '0', String(px.w), String(Math.round(px.w * r))];
 }
 
+const OBJ = join(FLEET, '..', 'cap-objects', 'out');
+/** The app's own object: a wide scene for the hero and a square for tiles. Kept in the site when the workshop is missing. */
+function objectPictures(slug) {
+  const dir = join(OUT, 'assets', 'objects');
+  mkdirSync(dir, { recursive: true });
+  for (const [from, to, w] of [[`${slug}_wide2000.png`, `${slug}.webp`, 2000], [`${slug}_1000.png`, `${slug}-sq.webp`, 720]]) {
+    if (existsSync(join(OBJ, from))) spawnSync('cwebp', ['-quiet', '-q', '86', '-resize', String(w), '0', join(OBJ, from), '-o', join(dir, to)]);
+  }
+}
+
+const deckVars = (d) => `--g:${d.colors.ground};--i:${d.colors.ink};--d:${d.colors.dim};--a:${d.colors.accent};--o:${d.colors.on}`;
+const tilePic = (slug) => (DECKS[slug] ? `/apps/assets/objects/${slug}-sq.webp` : `/apps/assets/icons/${slug}.svg`);
+
+function renderHero(app, version, shots, desc) {
+  const d = DECKS[app.slug];
+  const cta = app.privateBeta
+    ? `<a class="btn btn--fill" href="/support.html${app.slug === 'deefoodie' ? '#deefoodie' : ''}">Ask about the beta</a>`
+    : `<a class="btn btn--fill" href="${esc(app.url)}">Open ${esc(app.name)}</a><a class="btn btn--ghost" href="#screens">See the screens</a>`;
+  const meta = `<p class="hero__meta">Free. No account. <span data-live-version="${esc(version)}">v${esc(version)}</span></p>`;
+  if (!d) {
+    return `<section class="hero" aria-labelledby="h1"><div class="hero__text">
+      <img class="hero__icon" src="/apps/assets/icons/${esc(app.slug)}.svg" alt="" width="88" height="88">
+      <h1 id="h1">${esc(app.name)}</h1><p class="hero__lead">${esc(desc)}</p><p class="hero__pitch">${esc(app.pitch)}</p>
+      <div class="hero__cta">${cta}</div></div>${heroVisual(shots)}</section>`;
+  }
+  const find = (q) => {
+    const key = q.replace(/^--/, '').replace(/--/g, '-');
+    const own = shots.filter((s) => s.device === 'iphone');
+    return own.find((s) => s.theme === d.theme && s.id.includes(key)) || own.find((s) => s.id.includes(key));
+  };
+  return `<section class="scene" style="${deckVars(d)}" aria-labelledby="h1">
+    <img class="scene__pic" src="/apps/assets/objects/${esc(app.slug)}.webp" alt="${esc(d.object)}" width="2000" height="1125" fetchpriority="high">
+    <div class="scene__text">
+      <p class="scene__name">${esc(app.name)}${app.privateBeta ? ', in private beta' : ''}</p>
+      <h1 id="h1">${esc(d.line)}</h1>
+      <p class="scene__lead">${esc(d.lead || desc)}</p>
+      <div class="hero__cta">${cta}</div>
+      ${meta}
+    </div>
+  </section>
+  ${d.features.map((f) => {
+    const pics = [...new Set(f.shots.map(find).filter(Boolean))];
+    return `<section class="point${f.flip ? ' point--flip' : ''}" style="${deckVars(d)}"><div class="point__text"><h2>${esc(f.title)}</h2><p>${esc(f.text)}</p></div>
+    <div class="point__pics">${pics.map((s) => deviceFigure(s)).join('')}</div></section>`;
+  }).join('')}`;
+}
+
 /** Copy + downsize gallery shots into apps/<slug>/shots/. Returns shot records for the page. */
 function ingestGallery(repoPath, slug) {
   const dir = join(repoPath, 'docs', 'screenshots', 'gallery');
   const man = readJson(join(dir, 'gallery-manifest.json'));
   if (!man?.shots?.length) return Object.assign([], { schemes: [], schemeNote: '' });
   const dest = join(OUT, slug, 'shots');
-  rmSync(dest, { recursive: true, force: true });
+  const keep = new Set();
   const seen = new Set();
   const pixels = new Set(); // identical captures (e.g. a language toggle that didn't change the screen)
   const shots = [];
@@ -218,7 +220,10 @@ function ingestGallery(repoPath, slug) {
     const rel = `shots/${s.theme}/${s.device}/${id}.webp`;
     mkdirSync(dirname(join(OUT, slug, rel)), { recursive: true });
     const crop = viewportCrop(src, s.device, s);
-    const r = spawnSync('cwebp', ['-quiet', ...crop, '-resize', String(DEVICE_W[s.device]), '0', '-q', '72', '-m', '6', src, '-o', join(OUT, slug, rel)]);
+    const to = join(OUT, slug, rel);
+    keep.add(to);
+    const fresh = existsSync(to) && statSync(to).mtimeMs > statSync(src).mtimeMs; // unchanged pictures are not encoded again
+    const r = fresh ? { status: 0 } : spawnSync('cwebp', ['-quiet', ...crop, '-resize', String(DEVICE_W[s.device]), '0', '-q', '72', '-m', '6', src, '-o', join(OUT, slug, rel)]);
     if (r.status !== 0) cpSync(src, join(OUT, slug, rel));
     const ratio = crop.length ? Number(crop[4]) / Number(crop[3]) : s.w && s.h ? s.h / s.w : DEVICE_R[s.device];
     shots.push({
@@ -226,6 +231,7 @@ function ingestGallery(repoPath, slug) {
       theme: s.theme, device: s.device, src: rel, w: DEVICE_W[s.device], h: Math.round(DEVICE_W[s.device] * ratio),
     });
   }
+  if (existsSync(dest)) for (const f of readdirSync(dest, { recursive: true })) { const full = join(dest, f); if (statSync(full).isFile() && !keep.has(full)) rmSync(full); }
   shots.schemes = [...new Set(shots.map((x) => x.theme))];
   shots.schemeNote = man.schemeNote || '';
   return shots;
@@ -316,13 +322,13 @@ function renderApp(app, ctx) {
   }
   const screenCount = groups.reduce((n, g) => n + g.items.length, 0);
   const faq = [
-    ['Is it free?', app.privateBeta ? 'DeeFoodie is free for invited beta testers.' : 'Yes. Every feature, no ads, no subscriptions, no account.'],
+    ['Is it free?', app.privateBeta ? 'Yes, for the people invited to the private beta.' : 'Yes. Every feature, no ads, no subscriptions, no account.'],
     ['Where is my data?', `${priv.stays} It lives in this browser on this device — clearing site data erases it, so export a backup first.`],
     ...(FAQ[app.slug] || []),
     ...(app.privateBeta ? [] : [['Does it work offline?', app.slug === 'ledgercap' ? 'Your portfolio does. Market prices need a connection.' : app.slug === 'travelcap' ? 'Your trips and documents do. Search, maps and weather need a connection.' : 'Yes, after the first visit.']]),
-    ['Do I need an account?', 'No. Open the Cap and use it — no signup wall.'],
-    ...(app.privateBeta ? [] : [['How do I install it?', 'Open the Cap, then Add to Home Screen (iPhone/iPad) or Install app (Android / desktop Chrome). About 30 seconds. See the Install section above.']]),
-    ['Can I export or leave?', 'Yes. Use the Cap’s Settings export/backup where offered, or clear site data for that Cap’s URL in your browser.'],
+    ['Do I need an account?', app.privateBeta ? 'No.' : 'No. Open it and use it.'],
+    ...(app.privateBeta ? [] : [['How do I install it?', 'Open it, then Add to Home Screen (iPhone/iPad) or Install app (Android / desktop Chrome). About 30 seconds. See the Install section above.']]),
+    ['Can I export or leave?', 'Yes. Save a copy first from the app’s Settings, where it is offered. Then erase it there, or remove the site’s data in your browser. That deletes everything.'],
   ];
   const data = JSON.stringify(shots).replace(/</g, '\\u003c');
   const hasStories = Boolean(storyBundle?.personas?.length);
@@ -331,34 +337,13 @@ function renderApp(app, ctx) {
 <body data-app="${esc(app.slug)}" data-repo="${esc(repo)}">
 ${topbar(app, true, hasStories)}
 <main id="main">
-  <section class="hero" aria-labelledby="h1">
-    <div class="hero__text">
-      <img class="hero__icon" src="/apps/assets/icons/${esc(app.slug)}.svg" alt="" width="88" height="88">
-      <p class="eyebrow">${esc(app.category)}${app.privateBeta ? ' · Private beta' : ''}</p>
-      <h1 id="h1">${esc(app.name)}</h1>
-      <p class="hero__lead">${esc(desc)}</p>
-      <p class="hero__pitch">${esc(app.pitch)}</p>
-      <div class="hero__cta">
-        ${app.privateBeta
-          ? `<a class="btn btn--fill" href="/support.html#deefoodie">Ask about the beta</a>`
-          : `<a class="btn btn--fill" href="${esc(app.url)}">Open ${esc(app.name)}</a><a class="btn btn--ghost" href="/apps/${esc(app.slug)}/#who-h">Example stories</a>`}
-      </div>
-      <p class="hero__meta"><span class="chip"><span class="dot" aria-hidden="true"></span><span data-live-version="${esc(version)}">v${esc(version)}</span></span><span>Free</span><span>No account</span><span>No ads or analytics</span></p>
-    </div>
-    ${heroVisual(shots)}
-  </section>
-
-  ${hasStories ? renderWhoUses(app, storyBundle, esc) : ''}
-
-  <section class="band" aria-label="Highlights">
-    ${(app.highlights || []).map((h) => `<span>${esc(h)}</span>`).join('')}
-  </section>
+  ${renderHero(app, version, shots, desc)}
 
   ${shots.length ? `<section class="section" id="screens" aria-labelledby="screens-h">
     <div class="section__head">
-      <div><h2 id="screens-h">Every screen</h2><p>${screenCount} screens from ${esc(app.name)} ${esc(version)}, captured ${shots.schemes.length > 1 ? 'in light and dark ' : ''}on iPhone${shots.some((x) => x.device === 'ipad') ? ', iPad' : ''} and Mac.${shots.schemeNote ? ` ${esc(shots.schemeNote)}` : ''}</p></div>
+      <div><h2 id="screens-h">Every screen</h2><p>${screenCount} screens from ${esc(app.name)} ${esc(version)}, captured ${shots.schemes.length > 1 ? 'in light and dark ' : ''}on ${['iPhone', ...(shots.some((x) => x.device === 'ipad') ? ['iPad'] : []), ...(shots.some((x) => x.device === 'mac') ? ['Mac'] : [])].join(', ').replace(/, ([^,]+)$/, ' and $1')}.${shots.schemeNote ? ` ${esc(shots.schemeNote)}` : ''}</p></div>
       <div class="gallery__tools">
-        <div class="seg" role="group" aria-label="Device" data-gal="device"><button type="button" data-v="iphone" aria-pressed="true">iPhone</button><button type="button" data-v="ipad" aria-pressed="false">iPad</button><button type="button" data-v="mac" aria-pressed="false">Mac</button></div>
+        ${shots.some((x) => x.device !== 'iphone') ? `<div class="seg" role="group" aria-label="Device" data-gal="device">${[['iphone', 'iPhone'], ['ipad', 'iPad'], ['mac', 'Mac']].filter(([k]) => shots.some((x) => x.device === k)).map(([k, l]) => `<button type="button" data-v="${k}" aria-pressed="${k === 'iphone'}">${l}</button>`).join('')}</div>` : ''}
         ${shots.schemes.length > 1 ? '<div class="seg" role="group" aria-label="Screenshot colours" data-gal="theme"><button type="button" data-v="light" aria-pressed="true">Light</button><button type="button" data-v="dark" aria-pressed="false">Dark</button></div>' : ''}
       </div>
     </div>
@@ -375,10 +360,12 @@ ${topbar(app, true, hasStories)}
     <div class="section__head"><div><h2 id="features-h">What it does</h2><p>${esc(app.hook)}</p></div></div>
     <ul class="features">${(app.features || []).map((f, i) => {
       const fid = (app.featureIds || [])[i] || slugify(f);
-      return `<li id="feat-${esc(fid)}"><span class="features__n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span>${esc(f)}</span></li>`;
+      return `<li id="feat-${esc(fid)}">${esc(f)}</li>`;
     }).join('')}</ul>
     ${groups.length ? `<div class="tour">${groups.map((g) => `<div class="tour__group"><h3>${esc(g.name)}</h3><ul>${g.items.map((s) => `<li><strong>${esc(s.screen)}</strong>${s.caption ? `<span>${esc(s.caption)}</span>` : ''}</li>`).join('')}</ul></div>`).join('')}</div>` : ''}
   </section>
+
+  ${hasStories ? renderWhoUses(app, storyBundle, esc) : ''}
 
   <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="section__head"><div><h2 id="privacy-h">Privacy, plainly</h2><p>Taken from ${esc(app.name)}’s own privacy page.</p></div></div>
@@ -407,21 +394,21 @@ ${topbar(app, true, hasStories)}
   <section class="section" id="new" aria-labelledby="new-h">
     <div class="release card">
       <div><h2 id="new-h">Latest release</h2><p><span class="chip"><span data-live-version="${esc(version)}">v${esc(version)}</span></span>${log[0]?.date ? ` <time datetime="${esc(log[0].date)}">${esc(new Date(log[0].date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }))}</time>` : ''}</p></div>
-      ${app.privateBeta ? '' : `<a class="btn btn--ghost btn--sm" href="https://github.com/shamikhahmed/${esc(repo)}/blob/main/CHANGELOG.md">Release history</a>`}
+      ${app.privateBeta || !app.github ? '' : `<a class="btn btn--ghost btn--sm" href="https://github.com/shamikhahmed/${esc(repo)}/blob/main/CHANGELOG.md">Release history</a>`}
     </div>
   </section>
 
   ${DISCLAIMER[app.slug] ? `<p class="disclaimer">${esc(DISCLAIMER[app.slug])}</p>` : ''}
 </main>
 <footer class="foot">
-  <p class="foot__label">More Caps</p>
+  <p class="foot__label">More apps</p>
   <ul class="foot__caps">${others.map((o) => {
     const href = o.wip && !o.privateBeta && (o.slug === 'ideacap' || o.slug === 'carcap')
       ? (o.slug === 'ideacap' ? '/IdeaCap/' : '/CarCap/')
       : `/apps/${esc(o.slug)}/`;
-    return `<li><a href="${href}"><img src="/apps/assets/icons/${esc(o.slug)}.svg" alt="" width="40" height="40" loading="lazy"><span>${esc(o.name)}</span></a></li>`;
+    return `<li><a href="${href}"><img src="${tilePic(o.slug)}" alt="" width="64" height="64" loading="lazy"><span>${esc(o.name)}</span></a></li>`;
   }).join('')}</ul>
-  <nav class="foot__links" aria-label="Footer"><a href="/apps/">All Caps</a><a href="/stories/">Examples</a><a href="/">Capricorn OS</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/shamikhahmed">GitHub</a></nav>
+  <nav class="foot__links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/stories/">Examples</a><a href="/">Capricorn OS</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/shamikhahmed">GitHub</a></nav>
   <p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p>
 </footer>
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
@@ -445,30 +432,31 @@ function renderIndex(apps, versions) {
     const href = retiredHref
       ? (a.slug === 'ideacap' ? '/IdeaCap/' : a.slug === 'carcap' ? '/CarCap/' : `/apps/${esc(a.slug)}/`)
       : `/apps/${esc(a.slug)}/`;
-    return `<li><a class="capcard" href="${href}" style="--c:${esc(a.accent)}">
-    <img src="/apps/assets/icons/${esc(a.slug)}.svg" alt="" width="64" height="64" loading="lazy">
-    <span class="capcard__name">${esc(a.name)}${a.privateBeta ? ' <em>Private beta</em>' : ''}${retiredHref ? ' <em>Retired</em>' : ''}</span>
-    <span class="capcard__desc">${esc(DESC[a.slug] || a.tagline)}</span>
-    <span class="capcard__meta">${esc(a.category)} · ${retiredHref ? 'retired' : `v${esc(versions[a.slug] || a.ver)}`}</span>
-  </a></li>`;
+    const d = DECKS[a.slug];
+    if (d) {
+      return `<li><a class="tile" href="${href}" style="${deckVars(d)}"><img src="/apps/assets/objects/${esc(a.slug)}.webp" alt="" width="2000" height="1125" loading="lazy">
+    <span class="tile__name">${esc(a.name)}${a.privateBeta ? ', private beta' : ''}</span><span class="tile__line">${esc(d.line)}</span></a></li>`;
+    }
+    return `<li><a class="capcard" href="${href}"><img src="/apps/assets/icons/${esc(a.slug)}.svg" alt="" width="64" height="64" loading="lazy">
+    <span class="capcard__name">${esc(a.name)}</span><span class="capcard__desc">${esc(DESC[a.slug] || a.tagline)}</span>
+    <span class="capcard__meta">${a.privateBeta ? 'Private beta' : 'Retired, still opens'}</span></a></li>`;
   };
   const liveCount = live.length;
-  const liveLabel = liveCount === 11 ? 'Eleven' : String(liveCount);
-  const desc = `${liveLabel} Cap apps by Capricorn Systems. Open a Cap, install in about 30 seconds. No ads, no analytics, no mandatory account.`;
+  const liveLabel = liveCount === 11 ? 'Eleven' : liveCount === 9 ? 'Nine' : liveCount === 10 ? 'Ten' : String(liveCount);
+  const desc = `${liveLabel} apps by Capricorn Systems. They open in your browser and keep what you write on your own device. No account, no adverts.`;
   return `${head({ title: 'Cap apps — Capricorn Systems', desc, canonical: `${BASE}/apps/`, og: `${BASE}/assets/og.png`, pal })}
 <body>
 ${topbar(null, false)}
 <main id="main">
   <section class="hero hero--index" aria-labelledby="h1">
     <div class="hero__text">
-      <p class="eyebrow">Capricorn Systems</p>
-      <h1 id="h1">${liveLabel} Caps. One rule.</h1>
-      <p class="hero__lead">Open a Cap as a PWA. Install in about 30 seconds. No ads, no analytics, no mandatory account — each page says what stays on your device.</p>
-      <div class="hero__cta"><a class="btn btn--fill" href="/">Enter Capricorn OS</a><a class="btn btn--ghost" href="/support.html#how-to-install">How to install</a></div>
+      <h1 id="h1">Small apps for real life.</h1>
+      <p class="hero__lead">They open in your browser, go on your Home Screen, and keep what you write on your own device. No account, no adverts.</p>
+      <div class="hero__cta"><a class="btn btn--ghost" href="/support.html#how-to-install">How to install</a></div>
     </div>
   </section>
-  <section class="section" aria-label="Live Caps"><ul class="capgrid">${live.map((a) => card(a)).join('')}</ul></section>
-  ${retired.length ? `<section class="section" aria-labelledby="retired-h"><div class="section__head"><div><h2 id="retired-h">Retired Caps</h2><p>Still reachable for history — not part of the live install fleet.</p></div></div><ul class="capgrid capgrid--retired">${retired.map((a) => card(a, true)).join('')}</ul></section>` : ''}
+  <section class="section" aria-label="Live Caps"><ul class="tiles">${live.filter((a) => DECKS[a.slug]).map((a) => card(a)).join('')}</ul><ul class="capgrid">${live.filter((a) => !DECKS[a.slug]).map((a) => card(a)).join('')}</ul></section>
+  ${retired.length ? `<section class="section" aria-labelledby="retired-h"><div class="section__head"><div><h2 id="retired-h">Retired</h2><p>These still open, but they are not being worked on.</p></div></div><ul class="capgrid capgrid--retired">${retired.map((a) => card(a, true)).join('')}</ul></section>` : ''}
 </main>
 <footer class="foot"><nav class="foot__links" aria-label="Footer"><a href="/">Capricorn OS</a><a href="/stories/">Examples</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/shamikhahmed">GitHub</a></nav><p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p></footer>
 <script src="/apps/assets/minisite.js" defer></script>
@@ -504,6 +492,7 @@ const only = new Set(
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean),
 );
+for (const a of APPS) if (DECKS[a.slug]) objectPictures(a.slug);
 const versions = {};
 const ogJobs = [];
 for (const app of APPS) {
@@ -592,3 +581,4 @@ if (existsSync(join(pwCore, 'index.mjs'))) {
 }
 rmSync(join(OUT, 'og-jobs.json'), { force: true });
 console.log(`✓ apps/index.html (${APPS.length} Caps) → ${OUT}`);
+writeSitePages({ HUB: join(OUT, '..'), APPS, versions, head, topbar, palette, esc, BASE });

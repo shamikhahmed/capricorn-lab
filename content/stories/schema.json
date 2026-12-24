@@ -132,8 +132,6 @@
         "headline",
         "summary",
         "day",
-        "before",
-        "after",
         "video",
         "features_used",
         "quote",
@@ -175,20 +173,6 @@
           "minItems": 1,
           "items": {
             "$ref": "#/$defs/dayStep"
-          }
-        },
-        "before": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/metric"
-          }
-        },
-        "after": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/metric"
           }
         },
         "video": {

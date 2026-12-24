@@ -53,26 +53,6 @@
           "alt": "Wishlist"
         }
       ],
-      "before": [
-        {
-          "label": "Forgot where she ate",
-          "value": "Weekly"
-        },
-        {
-          "label": "Ratings",
-          "value": "In head"
-        }
-      ],
-      "after": [
-        {
-          "label": "Visits logged",
-          "value": "Journal"
-        },
-        {
-          "label": "Ratings",
-          "value": "Saved"
-        }
-      ],
       "video": {
         "mp4": "dee/story.mp4",
         "webm": "dee/story.webm",
@@ -138,26 +118,6 @@
           "shot": "arsalan/05-iphone",
           "device": "iphone",
           "alt": "Home"
-        }
-      ],
-      "before": [
-        {
-          "label": "Forgot kid-friendly spots",
-          "value": "Often"
-        },
-        {
-          "label": "Notes in chat",
-          "value": "Lost"
-        }
-      ],
-      "after": [
-        {
-          "label": "Tagged spots",
-          "value": "In journal"
-        },
-        {
-          "label": "Wishlist",
-          "value": "Shared intent"
         }
       ],
       "video": {
@@ -226,26 +186,6 @@
           "shot": "noor/05-iphone",
           "device": "iphone",
           "alt": "Seasonal"
-        }
-      ],
-      "before": [
-        {
-          "label": "Budget spots forgotten",
-          "value": "Yes"
-        },
-        {
-          "label": "Map",
-          "value": "In head"
-        }
-      ],
-      "after": [
-        {
-          "label": "Budget list",
-          "value": "Wishlist"
-        },
-        {
-          "label": "Map",
-          "value": "Pinned"
         }
       ],
       "video": {

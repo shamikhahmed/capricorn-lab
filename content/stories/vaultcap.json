@@ -10,75 +10,55 @@
       "city": "Lahore, Pakistan",
       "goal": "Family documents and expiries in one encrypted vault",
       "headline": "How Ayesha stopped digging through drawers",
-      "summary": "Ayesha runs a pharmacy and two school runs in Lahore. She finds documents on her phone between customers, reviews family profiles on the kitchen iPad, and does banks plus Zakat on the laptop — always on-device, always fictional sample data.",
+      "summary": "Ayesha runs a pharmacy and a family. Her papers stopped living in three drawers.",
       "day": [
         {
           "time": "07:40",
-          "title": "Morning vault",
-          "text": "Pharmacy keys in one hand, Ayesha opens VaultCap on her iPhone — three expiries this month, including a school passport she would have found in a drawer too late.",
+          "title": "Morning look",
+          "text": "Before opening the pharmacy, Ayesha sees her whole picture on one screen.",
           "shot": "ayesha/01-iphone",
           "device": "iphone",
-          "alt": "Vault home on iPhone"
+          "alt": "Morning look: VaultCap on iPhone"
         },
         {
           "time": "12:15",
-          "title": "Documents find",
-          "text": "Between customers a phone search finds the passport scan in seconds; she texts the school office without leaving the counter or digging through WhatsApp.",
+          "title": "Found in seconds",
+          "text": "A customer waits while she finds the passport scan. It takes seconds.",
           "shot": "ayesha/02-iphone",
           "device": "iphone",
-          "alt": "Documents on phone"
+          "alt": "Found in seconds: VaultCap on iPhone"
         },
         {
           "time": "18:30",
-          "title": "Family on iPad",
-          "text": "Kitchen iPad after school runs: husband’s profile separate, kids’ docs labeled, everything still on-device — no family Dropbox argument.",
+          "title": "Everyone has a page",
+          "text": "On the kitchen iPad each family member has a profile with their own papers.",
           "shot": "ayesha/03-ipad",
           "device": "ipad",
-          "alt": "Family profiles on iPad"
+          "alt": "Everyone has a page: VaultCap on iPad"
         },
         {
           "time": "20:10",
-          "title": "Banks glance",
-          "text": "Laptop for a calm look at sample bank accounts before Ramadan planning; numbers illustrative, tone quiet, no tipping or advice.",
+          "title": "Banks, one list",
+          "text": "Accounts from different banks on one laptop screen, kept only on that laptop.",
           "shot": "ayesha/04-mac",
           "device": "mac",
-          "alt": "Banks on laptop"
+          "alt": "Banks, one list: VaultCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Zakat summary",
-          "text": "Same laptop shows a Zakat summary from holdings so she can email the accountant without photographing paper ledgers.",
+          "title": "Zakat",
+          "text": "VaultCap adds up what counts and shows the sum, so she can check it with a scholar.",
           "shot": "ayesha/05-mac",
           "device": "mac",
-          "alt": "Zakat on laptop"
+          "alt": "Zakat: VaultCap on laptop"
         },
         {
           "time": "21:40",
-          "title": "Reminders set",
-          "text": "Phone locks with renewal reminders confirmed. Drawers stay drawers. The vault stays the vault.",
+          "title": "Before it expires",
+          "text": "Reminders show which papers run out next.",
           "shot": "ayesha/06-iphone",
           "device": "iphone",
-          "alt": "Reminders on phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Time to find a passport",
-          "value": "20 min"
-        },
-        {
-          "label": "Places documents lived",
-          "value": "3 drawers + chats"
-        }
-      ],
-      "after": [
-        {
-          "label": "Time to find a passport",
-          "value": "1 min"
-        },
-        {
-          "label": "Expiry surprises",
-          "value": "0 missed"
+          "alt": "Before it expires: VaultCap on iPhone"
         }
       ],
       "video": {
@@ -86,7 +66,7 @@
         "webm": "ayesha/story.webm",
         "vtt": "ayesha/story.vtt",
         "poster": "ayesha/poster.jpg",
-        "transcript": "Morning vault on iPhone shows expiries. Midday search finds a passport scan. Evening iPad separates family profiles. Laptop banks and Zakat stay calm and illustrative. Phone reminders lock the day. Fictional sample vault throughout."
+        "transcript": "Morning look. Before opening the pharmacy, Ayesha sees her whole picture on one screen. Found in seconds. A customer waits while she finds the passport scan. It takes seconds. Everyone has a page. On the kitchen iPad each family member has a profile with their own papers. Banks, one list. Accounts from different banks on one laptop screen, kept only on that laptop. Zakat. VaultCap adds up what counts and shows the sum, so she can check it with a scholar. Before it expires. Reminders show which papers run out next."
       },
       "features_used": [
         "family-profiles",
@@ -108,67 +88,47 @@
       "city": "Dubai, UAE",
       "goal": "Multi-currency accounts and a backup before a phone change",
       "headline": "How Omar backed up before swapping phones",
-      "summary": "Omar freelances across currencies. Phone for day balances, laptop for encrypted export, iPad when reviewing cards on the sofa.",
+      "summary": "Omar is paid in more than one currency and is about to change phones.",
       "day": [
         {
           "time": "09:00",
-          "title": "Currency glance",
-          "text": "Omar’s phone dashboard shows AED and GBP sample balances before the first client call — multi-currency without opening three banking apps.",
+          "title": "Two currencies",
+          "text": "Omar’s accounts are in different currencies. The dashboard shows them as one total.",
           "shot": "omar/01-iphone",
           "device": "iphone",
-          "alt": "Dashboard on phone"
+          "alt": "Two currencies: VaultCap on iPhone"
         },
         {
           "time": "11:30",
-          "title": "Cards check",
-          "text": "On the sofa he reviews cards on the iPad before lunch, expiry dates visible, no glovebox archaeology.",
+          "title": "Cards",
+          "text": "On the sofa he checks which card expires first.",
           "shot": "omar/02-ipad",
           "device": "ipad",
-          "alt": "Cards on iPad"
+          "alt": "Cards: VaultCap on iPad"
         },
         {
           "time": "16:00",
-          "title": "Export on laptop",
-          "text": "Laptop writes an encrypted .vos backup to a disk he owns — new phone week, no cloud rent, no “upload everything” pitch.",
+          "title": "A copy he owns",
+          "text": "He saves an encrypted backup to his own disk before changing phones.",
           "shot": "omar/03-mac",
           "device": "mac",
-          "alt": "Backup on laptop"
+          "alt": "A copy he owns: VaultCap on laptop"
         },
         {
           "time": "19:20",
-          "title": "Security review",
-          "text": "Security settings on the laptop get a once-over before the swap: demo labeled, passphrase habits intact.",
+          "title": "Locked",
+          "text": "The security page shows what protects the vault and what he could still turn on.",
           "shot": "omar/04-mac",
           "device": "mac",
-          "alt": "Security on laptop"
+          "alt": "Locked: VaultCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Phone ready",
-          "text": "New phone restores from the backup; the sample vault opens like nothing moved. He smiles at the boring success.",
+          "title": "New phone",
+          "text": "He restores the backup on the new phone. Same vault, nothing uploaded.",
           "shot": "omar/05-iphone",
           "device": "iphone",
-          "alt": "Restored vault on phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Fear of losing vault on swap",
-          "value": "High"
-        },
-        {
-          "label": "Backup age",
-          "value": "Unknown"
-        }
-      ],
-      "after": [
-        {
-          "label": "Encrypted export",
-          "value": "Done"
-        },
-        {
-          "label": "Restore tested",
-          "value": "On device"
+          "alt": "New phone: VaultCap on iPhone"
         }
       ],
       "video": {
@@ -176,14 +136,14 @@
         "webm": "omar/story.webm",
         "vtt": "omar/story.vtt",
         "poster": "omar/poster.jpg",
-        "transcript": "Omar reviews money on phone and iPad, exports on laptop, restores on a new phone. Fictional."
+        "transcript": "Two currencies. Omar’s accounts are in different currencies. The dashboard shows them as one total. Cards. On the sofa he checks which card expires first. A copy he owns. He saves an encrypted backup to his own disk before changing phones. Locked. The security page shows what protects the vault and what he could still turn on. New phone. He restores the backup on the new phone. Same vault, nothing uploaded."
       },
       "features_used": [
         "encrypted-backup",
         "aes-gcm-vault",
         "documents"
       ],
-      "quote": "New phone. Same vault. No cloud rent.",
+      "quote": "New phone. Same vault.",
       "fictional": true,
       "needs": [
         "money"
@@ -194,69 +154,49 @@
       "name": "Margaret Ellis",
       "age": 68,
       "city": "Manchester, UK",
-      "goal": "Pension and insurance papers her son can help with — large text",
-      "headline": "How Margaret keeps pension papers readable",
-      "summary": "Margaret uses larger text on iPhone, reviews documents on iPad with her son, and keeps settings clear on the laptop in the study.",
+      "goal": "Pension and insurance papers her son can help with",
+      "headline": "How Margaret put her papers in order",
+      "summary": "Margaret names her papers once, with her son’s help, and finds them again.",
       "day": [
         {
           "time": "10:00",
-          "title": "Large-text home",
-          "text": "Margaret’s iPhone home uses larger text so renewals are readable without asking her son to “just read this bit.”",
+          "title": "One clear number",
+          "text": "Margaret opens the app and reads the total at the top.",
           "shot": "margaret/01-iphone",
           "device": "iphone",
-          "alt": "Large text home"
+          "alt": "One clear number: VaultCap on iPhone"
         },
         {
           "time": "14:20",
-          "title": "Documents",
-          "text": "Documents list on the same phone holds pension letters she used to lose in the bureau — titles clear, not tiny scan thumbnails.",
+          "title": "The pension letter",
+          "text": "It used to live in the bureau. Now it has a name and a place.",
           "shot": "margaret/02-iphone",
           "device": "iphone",
-          "alt": "Documents large text"
+          "alt": "The pension letter: VaultCap on iPhone"
         },
         {
           "time": "16:00",
-          "title": "Son on iPad",
-          "text": "iPad on the table while her son helps label files; he can help without taking the papers away in a plastic bag.",
+          "title": "With her son",
+          "text": "Her son helps her name the files on the iPad. The papers stay in her house.",
           "shot": "margaret/03-ipad",
           "device": "ipad",
-          "alt": "Documents on iPad"
+          "alt": "With her son: VaultCap on iPad"
         },
         {
           "time": "19:00",
-          "title": "Reminders",
-          "text": "Laptop reminders for home insurance sit in the study beside the kettle — dates she can actually see.",
+          "title": "Home insurance",
+          "text": "The laptop shows the renewal date in good time.",
           "shot": "margaret/04-mac",
           "device": "mac",
-          "alt": "Reminders on laptop"
+          "alt": "Home insurance: VaultCap on laptop"
         },
         {
           "time": "19:40",
-          "title": "Settings check",
-          "text": "Settings on the laptop stay honest: demo labelled, text size kept. She closes the lid feeling organised, not managed.",
+          "title": "Set it once",
+          "text": "A few settings, then she leaves them alone.",
           "shot": "margaret/05-mac",
           "device": "mac",
-          "alt": "Settings on laptop"
-        }
-      ],
-      "before": [
-        {
-          "label": "Time to find a policy",
-          "value": "25 min"
-        },
-        {
-          "label": "Could read small print",
-          "value": "Often no"
-        }
-      ],
-      "after": [
-        {
-          "label": "Time to find a policy",
-          "value": "2 min"
-        },
-        {
-          "label": "Text size",
-          "value": "Comfortable"
+          "alt": "Set it once: VaultCap on laptop"
         }
       ],
       "video": {
@@ -264,7 +204,7 @@
         "webm": "margaret/story.webm",
         "vtt": "margaret/story.vtt",
         "poster": "margaret/poster.jpg",
-        "transcript": "Margaret uses large text on iPhone, reviews with her son on iPad, settings on laptop. Fictional."
+        "transcript": "One clear number. Margaret opens the app and reads the total at the top. The pension letter. It used to live in the bureau. Now it has a name and a place. With her son. Her son helps her name the files on the iPad. The papers stay in her house. Home insurance. The laptop shows the renewal date in good time. Set it once. A few settings, then she leaves them alone."
       },
       "features_used": [
         "expiry-reminders",

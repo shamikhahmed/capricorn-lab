@@ -206,7 +206,7 @@ function head(title, { back = '' } = {}) {
 }
 
 function appSheetHTML(app) {
-  const shot = app.screenshot && !app.wip && !app.privateBeta;
+  const shot = app.screenshot && (!app.wip || app.privateBeta);
   return `
     ${head(app.name)}
     <div class="ios-sheet__body ios-app" style="--accent:${app.accent}">

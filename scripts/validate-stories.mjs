@@ -54,7 +54,7 @@ for (const file of bundles) {
   const featureIds = new Set(app?.featureIds || []);
   for (const p of bundle.personas) {
     const pc = `${ctx} ${p.id || '?'}`;
-    req(p, ['id', 'name', 'age', 'city', 'goal', 'headline', 'summary', 'day', 'before', 'after', 'video', 'features_used', 'quote', 'fictional', 'needs'], pc);
+    req(p, ['id', 'name', 'age', 'city', 'goal', 'headline', 'summary', 'day', 'video', 'features_used', 'quote', 'fictional', 'needs'], pc);
     if (p.fictional !== true) fail(`${pc} fictional must be true`);
     for (const n of p.needs || []) {
       if (!NEEDS.has(n)) fail(`${pc} invalid need ${n}`);

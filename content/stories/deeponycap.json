@@ -8,69 +8,49 @@
       "name": "Ali Raza",
       "age": 27,
       "city": "Karachi, Pakistan",
-      "goal": "Sneaker collection + wishlist on every shelf",
+      "goal": "His childhood figures, found again and listed",
       "headline": "How Ali finally knew what he owned",
-      "summary": "Ali photographs pairs on phone, browses the shelf on iPad, and plans wishlist buys on laptop.",
+      "summary": "Ali lists the ponies he kept from childhood on his phone, finds their shelf on iPad, and plans the missing ones on laptop.",
       "day": [
         {
           "time": "09:00",
-          "title": "Shelf on phone",
-          "text": "Ali opens the collection on his phone while a box sits on the bed — finally matching what he owns to what he remembers owning.",
+          "title": "Open the stable",
+          "text": "Ali opens the box from his parents’ house and his phone side by side. Twenty-three figures, and he had guessed fifteen.",
           "shot": "ali/01-iphone",
           "device": "iphone",
           "alt": "Collection on phone"
         },
         {
           "time": "11:00",
-          "title": "Detail photos",
-          "text": "A quick phone photo attaches to a pair’s detail page so the shelf and the under-bed storage stop arguing.",
+          "title": "Write each one down",
+          "text": "Name, colour, size and series for every pony, one at a time, while the tea goes cold.",
           "shot": "ali/02-iphone",
           "device": "iphone",
-          "alt": "Pair detail"
+          "alt": "Series log"
         },
         {
           "time": "15:00",
-          "title": "iPad shelf map",
-          "text": "Wider shelf map on the iPad shows gaps and doubles; he laughs at two identical colourways he swore were unique.",
+          "title": "Shelf by shelf",
+          "text": "The map on his iPad shows which shelf each one stands on. Three are still in the box, and now he can see which three.",
           "shot": "ali/03-ipad",
           "device": "ipad",
-          "alt": "Shelf on iPad"
+          "alt": "Pony map on iPad"
         },
         {
           "time": "20:00",
-          "title": "Wishlist laptop",
-          "text": "Laptop wishlist before payday — wants, not cart panic — with notes on size and why he wants them.",
+          "title": "Only what is missing",
+          "text": "He writes a wishlist before payday: three must-haves, a few for someday, and nothing he already owns.",
           "shot": "ali/04-mac",
           "device": "mac",
           "alt": "Wishlist on laptop"
         },
         {
           "time": "21:00",
-          "title": "Stats glance",
-          "text": "Laptop stats show fictional counts only; he closes the lid knowing the shelf finally matches the boxes.",
+          "title": "Look at it properly",
+          "text": "The stats page adds it up by series and condition. He closes the lid pleased with a small, finished thing.",
           "shot": "ali/05-mac",
           "device": "mac",
           "alt": "Stats on laptop"
-        }
-      ],
-      "before": [
-        {
-          "label": "Pairs he forgot he owned",
-          "value": "6+"
-        },
-        {
-          "label": "Wishlist in chats",
-          "value": "Scattered"
-        }
-      ],
-      "after": [
-        {
-          "label": "Catalogued pairs",
-          "value": "On device"
-        },
-        {
-          "label": "Wishlist",
-          "value": "One list"
         }
       ],
       "video": {
@@ -78,14 +58,14 @@
         "webm": "ali/story.webm",
         "vtt": "ali/story.vtt",
         "poster": "ali/poster.jpg",
-        "transcript": "Ali catalogues on phone, reviews on iPad, plans on laptop. Fictional."
+        "transcript": "Open the stable. Ali opens the box from his parents’ house and his phone side by side. Twenty-three figures, and he had guessed fifteen. Write each one down. Name, colour, size and series for every pony, one at a time, while the tea goes cold. Shelf by shelf. The map on his iPad shows which shelf each one stands on. Three are still in the box, and now he can see which three. Only what is missing. He writes a wishlist before payday: three must-haves, a few for someday, and nothing he already owns. Look at it properly. The stats page adds it up by series and condition. He closes the lid pleased with a small, finished thing."
       },
       "features_used": [
         "photo-shelves",
         "wishlist-tiers",
         "user-defined-series"
       ],
-      "quote": "The shelf matches the box under the bed.",
+      "quote": "The list matches the box under the bed.",
       "fictional": true,
       "needs": [
         "fun"
@@ -96,69 +76,49 @@
       "name": "Fatima Hassan",
       "age": 36,
       "city": "Dubai, UAE",
-      "goal": "Kids’ book shelves she can tidy weekly",
-      "headline": "How Fatima keeps the kids’ shelves honest",
-      "summary": "Fatima logs books on phone, sorts shelves on iPad with the kids, plans donations on laptop.",
+      "goal": "A daughter’s pony shelf with no doubles",
+      "headline": "How Fatima stopped buying the same pony twice",
+      "summary": "Fatima lists new ponies on phone, sorts shelves with her daughter on iPad, and keeps the birthday list on laptop.",
       "day": [
         {
           "time": "08:30",
-          "title": "Scan a spine",
-          "text": "During breakfast tidy Fatima adds a spine on her phone so the kids’ shelves stop lying about what is already owned.",
+          "title": "New arrival",
+          "text": "A birthday pony goes into the log over breakfast, before it disappears into the toy basket.",
           "shot": "fatima/01-iphone",
           "device": "iphone",
-          "alt": "Add book on phone"
+          "alt": "Series log on phone"
         },
         {
           "time": "16:00",
-          "title": "Kids on iPad",
-          "text": "After school the iPad shelf is a game: they point at favourites, she marks duplicates before the next book fair.",
+          "title": "Sort it together",
+          "text": "After school her daughter moves ponies between shelves on the iPad, then walks over and moves the real ones to match.",
           "shot": "fatima/02-ipad",
           "device": "ipad",
-          "alt": "Shelf with kids"
+          "alt": "Pony map with her daughter"
         },
         {
           "time": "20:30",
-          "title": "Donation list",
-          "text": "Laptop donation list for the weekend drop — titles leaving the house on purpose, not vanishing into a car boot.",
+          "title": "Check before the shop",
+          "text": "Fatima looks through the log on the laptop before ordering. The one in her basket is already on Shelf 2.",
           "shot": "fatima/03-mac",
           "device": "mac",
-          "alt": "Donation plan"
+          "alt": "Log on laptop"
         },
         {
           "time": "21:00",
-          "title": "Wishlist trim",
-          "text": "Wishlist trimmed on the laptop so the next buy is intentional, not a double of something under the bed.",
+          "title": "Birthday list",
+          "text": "The wishlist has three levels, so grandparents know which one matters most.",
           "shot": "fatima/04-mac",
           "device": "mac",
-          "alt": "Wishlist"
+          "alt": "Wishlist on laptop"
         },
         {
           "time": "21:20",
-          "title": "Phone lock",
-          "text": "Phone confirms tonight’s adds before she locks the screen and calls it a weekly win.",
+          "title": "Lights out",
+          "text": "One last look on the phone. Everyone is on a shelf. Everyone has a name.",
           "shot": "fatima/05-iphone",
           "device": "iphone",
-          "alt": "Confirm on phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Duplicate buys",
-          "value": "Monthly"
-        },
-        {
-          "label": "Shelf chaos",
-          "value": "High"
-        }
-      ],
-      "after": [
-        {
-          "label": "Duplicates caught",
-          "value": "Before checkout"
-        },
-        {
-          "label": "Weekly tidy",
-          "value": "Logged"
+          "alt": "Stable on phone"
         }
       ],
       "video": {
@@ -166,7 +126,7 @@
         "webm": "fatima/story.webm",
         "vtt": "fatima/story.vtt",
         "poster": "fatima/poster.jpg",
-        "transcript": "Fatima logs on phone, sorts on iPad, plans on laptop. Fictional."
+        "transcript": "New arrival. A birthday pony goes into the log over breakfast, before it disappears into the toy basket. Sort it together. After school her daughter moves ponies between shelves on the iPad, then walks over and moves the real ones to match. Check before the shop. Fatima looks through the log on the laptop before ordering. The one in her basket is already on Shelf 2. Birthday list. The wishlist has three levels, so grandparents know which one matters most. Lights out. One last look on the phone. Everyone is on a shelf. Everyone has a name."
       },
       "features_used": [
         "photo-shelves",
@@ -184,69 +144,49 @@
       "name": "George Whitfield",
       "age": 61,
       "city": "Manchester, UK",
-      "goal": "Vinyl with condition notes",
-      "headline": "How George keeps condition notes with the sleeves",
-      "summary": "George photographs sleeves on phone, reviews the collection on iPad, updates condition on laptop.",
+      "goal": "Vintage figures with condition notes",
+      "headline": "How George keeps a condition note with every figure",
+      "summary": "George photographs vintage ponies on phone, looks through them on iPad, and keeps an up-to-date list on laptop.",
       "day": [
         {
           "time": "10:00",
-          "title": "Sleeve photo",
-          "text": "George photographs a sleeve on his phone and adds a condition note that will travel with the record, not live in his head.",
+          "title": "Photo first",
+          "text": "George photographs a figure on the kitchen table and writes down the condition while the light is good.",
           "shot": "george/01-iphone",
           "device": "iphone",
-          "alt": "Vinyl detail"
+          "alt": "Collection on phone"
         },
         {
           "time": "14:00",
-          "title": "iPad browse",
-          "text": "Afternoon iPad browse through the collection feels like standing at the shelves without kneeling on the floor.",
+          "title": "A slow look",
+          "text": "In the afternoon he goes through the stable on his iPad, without lifting anything fragile off a shelf.",
           "shot": "george/02-ipad",
           "device": "ipad",
           "alt": "Collection on iPad"
         },
         {
           "time": "19:00",
-          "title": "Laptop inventory",
-          "text": "Laptop inventory for insurance — full list current, fictional values illustrative, no spreadsheet from 2011.",
+          "title": "A list for the insurer",
+          "text": "The log prints as a clean list with condition and his own estimated values. He files it with the policy.",
           "shot": "george/03-mac",
           "device": "mac",
-          "alt": "Inventory on laptop"
+          "alt": "Log on laptop"
         },
         {
           "time": "20:00",
-          "title": "Wishlist pressings",
-          "text": "Wishlist of pressings on the laptop; he wants fewer impulse buys and better notes when he finds one.",
+          "title": "Fewer, better",
+          "text": "Four figures on the wishlist, each with a note about the condition he would accept.",
           "shot": "george/04-mac",
           "device": "mac",
-          "alt": "Wishlist"
+          "alt": "Wishlist on laptop"
         },
         {
           "time": "20:30",
-          "title": "Phone end",
-          "text": "Phone confirms today’s adds. The note finally travels with the sleeve.",
+          "title": "Enough for today",
+          "text": "Mint, good, played, loved. He likes that the last one is a condition too.",
           "shot": "george/05-iphone",
           "device": "iphone",
-          "alt": "Phone confirm"
-        }
-      ],
-      "before": [
-        {
-          "label": "Condition forgotten",
-          "value": "Often"
-        },
-        {
-          "label": "Insurance list",
-          "value": "Out of date"
-        }
-      ],
-      "after": [
-        {
-          "label": "Condition noted",
-          "value": "Per sleeve"
-        },
-        {
-          "label": "List current",
-          "value": "On device"
+          "alt": "Stats on phone"
         }
       ],
       "video": {
@@ -254,13 +194,13 @@
         "webm": "george/story.webm",
         "vtt": "george/story.vtt",
         "poster": "george/poster.jpg",
-        "transcript": "George notes condition on phone, browses on iPad, inventories on laptop. Fictional."
+        "transcript": "Photo first. George photographs a figure on the kitchen table and writes down the condition while the light is good. A slow look. In the afternoon he goes through the stable on his iPad, without lifting anything fragile off a shelf. A list for the insurer. The log prints as a clean list with condition and his own estimated values. He files it with the policy. Fewer, better. Four figures on the wishlist, each with a note about the condition he would accept. Enough for today. Mint, good, played, loved. He likes that the last one is a condition too."
       },
       "features_used": [
         "photo-shelves",
         "independent-tracker"
       ],
-      "quote": "The note travels with the record.",
+      "quote": "The note stays with the figure.",
       "fictional": true,
       "needs": [
         "fun"

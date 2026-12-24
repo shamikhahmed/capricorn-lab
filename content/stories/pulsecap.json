@@ -8,69 +8,49 @@
       "name": "Sara Ahmed",
       "age": 26,
       "city": "Karachi, Pakistan",
-      "goal": "A beginner 3-day split she can log offline at a basement gym",
-      "headline": "How Sara logged her first consistent month",
-      "summary": "Sara trains in a basement gym with weak signal. Phone for the logger on the floor, iPad for My Plan on the bus, laptop for progress charts on Sundays.",
+      "goal": "A beginner plan she can log without signal",
+      "headline": "How Sara trains in a basement with no signal",
+      "summary": "Sara is new to lifting. Her gym has no signal, so the log has to work without it.",
       "day": [
         {
           "time": "07:00",
-          "title": "Plan on the bus",
-          "text": "On the bus Sara opens My Plan on her iPad and confirms today’s 3-day split before she even reaches the basement gym with the unreliable signal.",
+          "title": "Pick a plan",
+          "text": "On the bus Sara compares plans and keeps the one that fits three days a week.",
           "shot": "sara/01-ipad",
-          "device": "ipad",
-          "alt": "My Plan on iPad"
+          "device": "iphone",
+          "alt": "Pick a plan: PulseCap on iPhone"
         },
         {
           "time": "07:40",
-          "title": "First warm-up set",
-          "text": "Phone logger open on the first warm-up set — kilograms and reps save locally with no cloud spinner, which matters when the Wi-Fi dies mid-session.",
+          "title": "Last time, beside today",
+          "text": "The logger shows what she lifted last time next to every exercise.",
           "shot": "sara/02-iphone",
           "device": "iphone",
-          "alt": "Workout logger on iPhone"
+          "alt": "Last time, beside today: PulseCap on iPhone"
         },
         {
           "time": "08:15",
-          "title": "Superset done",
-          "text": "Still offline for the superset; the rest timer ticks on the phone while she watches the clock on the wall, not an app store login wall.",
+          "title": "No signal, no problem",
+          "text": "The gym is in a basement. Every set still saves on her phone.",
           "shot": "sara/03-iphone",
           "device": "iphone",
-          "alt": "Rest timer on phone"
+          "alt": "No signal, no problem: PulseCap on iPhone"
         },
         {
           "time": "20:00",
           "title": "Sunday charts",
-          "text": "Sunday evening she opens the laptop progress chart and smiles at three finished sessions — volume up gently, ego left outside.",
+          "text": "On Sunday evening she looks at the last few weeks side by side.",
           "shot": "sara/04-mac",
-          "device": "mac",
-          "alt": "Progress on laptop"
+          "device": "iphone",
+          "alt": "Sunday charts: PulseCap on iPhone"
         },
         {
           "time": "20:30",
-          "title": "Next week tweak",
-          "text": "She nudges next week’s load on My Plan from the laptop, then closes the lid. The basement will still be offline. The log will still work.",
+          "title": "Build her own",
+          "text": "She writes her own day in the program builder and saves it.",
           "shot": "sara/05-mac",
-          "device": "mac",
-          "alt": "Plan edit on laptop"
-        }
-      ],
-      "before": [
-        {
-          "label": "Workouts abandoned mid-set",
-          "value": "Half"
-        },
-        {
-          "label": "Remembered last weights",
-          "value": "Guesswork"
-        }
-      ],
-      "after": [
-        {
-          "label": "Workouts finished",
-          "value": "11 / 12"
-        },
-        {
-          "label": "Last weights",
-          "value": "On screen"
+          "device": "iphone",
+          "alt": "Build her own: PulseCap on iPhone"
         }
       ],
       "video": {
@@ -78,7 +58,7 @@
         "webm": "sara/story.webm",
         "vtt": "sara/story.vtt",
         "poster": "sara/poster.jpg",
-        "transcript": "Sara reviews My Plan on iPad, logs sets offline on iPhone, and checks progress on laptop. Fictional."
+        "transcript": "Pick a plan. On the bus Sara compares plans and keeps the one that fits three days a week. Last time, beside today. The logger shows what she lifted last time next to every exercise. No signal, no problem. The gym is in a basement. Every set still saves on her phone. Sunday charts. On Sunday evening she looks at the last few weeks side by side. Build her own. She writes her own day in the program builder and saves it."
       },
       "features_used": [
         "exercise-library",
@@ -95,69 +75,49 @@
       "name": "Daniel Okonkwo",
       "age": 38,
       "city": "London, UK",
-      "goal": "Runner-plus-strength progress he can trust",
-      "headline": "How Daniel mixes runs and lifts without losing the thread",
-      "summary": "Daniel coaches himself between client meetings. Phone at the track, iPad for mobility, laptop for long progress reviews.",
+      "goal": "Strength work around long runs",
+      "headline": "How Daniel lifts without wrecking his runs",
+      "summary": "Daniel runs, and lifts to stay strong. He checks how recovered he is before choosing the weight.",
       "day": [
         {
           "time": "06:20",
-          "title": "Track intervals",
-          "text": "At the track Daniel keeps the phone in hand for interval notes — pace, rest, how the left knee felt — one log instead of a separate running app he never opens.",
+          "title": "How did you sleep",
+          "text": "Five quick answers in the morning, and a readiness score made from them.",
           "shot": "daniel/01-iphone",
           "device": "iphone",
-          "alt": "Cardio log on iPhone"
+          "alt": "How did you sleep: PulseCap on iPhone"
         },
         {
           "time": "12:40",
-          "title": "Desk mobility",
-          "text": "Between client calls he opens a short mobility block on the iPad at his desk, twelve minutes, then back to email without changing clothes.",
+          "title": "The sore ankle",
+          "text": "Daniel looks up his ankle. The page says when to see a professional instead.",
           "shot": "daniel/02-ipad",
-          "device": "ipad",
-          "alt": "Mobility on iPad"
+          "device": "iphone",
+          "alt": "The sore ankle: PulseCap on iPhone"
         },
         {
           "time": "18:50",
-          "title": "Strength session",
-          "text": "After work the phone logger takes squats and accessories; last week’s numbers are already there so he is not guessing under fluorescent lights.",
+          "title": "Pull day",
+          "text": "Rows, pulldowns, curls. Last week’s numbers are already there.",
           "shot": "daniel/03-iphone",
           "device": "iphone",
-          "alt": "Strength log on phone"
+          "alt": "Pull day: PulseCap on iPhone"
         },
         {
           "time": "21:00",
-          "title": "Week review",
-          "text": "Laptop charts at night show volume trending up gently — strength and runs in one place, no spreadsheet archaeology.",
+          "title": "Holding steady",
+          "text": "His bench has not moved in six sessions. While he trains for a race, that is the plan.",
           "shot": "daniel/04-mac",
-          "device": "mac",
-          "alt": "Charts on laptop"
+          "device": "iphone",
+          "alt": "Holding steady: PulseCap on iPhone"
         },
         {
           "time": "21:25",
-          "title": "Coach tip",
-          "text": "A rules-based Smart Coach tip appears on the laptop — not an LLM sermon, just a cue he accepts or dismisses with one tap.",
+          "title": "One tip",
+          "text": "Today shows one coaching tip made from his own log. He can ignore it.",
           "shot": "daniel/05-mac",
-          "device": "mac",
-          "alt": "Smart Coach on laptop"
-        }
-      ],
-      "before": [
-        {
-          "label": "Separate apps for run vs lift",
-          "value": "3 apps"
-        },
-        {
-          "label": "Skipped mobility",
-          "value": "Often"
-        }
-      ],
-      "after": [
-        {
-          "label": "Single log",
-          "value": "PulseCap"
-        },
-        {
-          "label": "Mobility done",
-          "value": "2× / week"
+          "device": "iphone",
+          "alt": "One tip: PulseCap on iPhone"
         }
       ],
       "video": {
@@ -165,14 +125,14 @@
         "webm": "daniel/story.webm",
         "vtt": "daniel/story.vtt",
         "poster": "daniel/poster.jpg",
-        "transcript": "Daniel logs runs and lifts on phone, mobility on iPad, reviews charts on laptop. Fictional."
+        "transcript": "How did you sleep. Five quick answers in the morning, and a readiness score made from them. The sore ankle. Daniel looks up his ankle. The page says when to see a professional instead. Pull day. Rows, pulldowns, curls. Last week’s numbers are already there. Holding steady. His bench has not moved in six sessions. While he trains for a race, that is the plan. One tip. Today shows one coaching tip made from his own log. He can ignore it."
       },
       "features_used": [
         "smart-coach",
         "pr-tracking",
         "recovery-readiness"
       ],
-      "quote": "One log for legs and long runs.",
+      "quote": "Some days the smart set is the light one.",
       "fictional": true,
       "needs": [
         "health"
@@ -183,69 +143,49 @@
       "name": "Khalid Al-Rashid",
       "age": 55,
       "city": "Riyadh, Saudi Arabia",
-      "goal": "Doctor-approved walking plus light weights, large text",
-      "headline": "How Khalid kept moving after clearance",
-      "summary": "Khalid’s doctor cleared light training. Large text on phone, iPad for calm plan view, laptop when his son visits to help.",
+      "goal": "Light training his doctor has cleared",
+      "headline": "How Khalid keeps moving",
+      "summary": "Khalid’s doctor cleared light training. He wants one clear screen and no pressure.",
       "day": [
         {
           "time": "05:50",
-          "title": "Morning walk log",
-          "text": "Before fajr traffic, Khalid logs a 25-minute walk on his iPhone with large text — slow is still training, and the doctor’s clearance lives in the note.",
+          "title": "Today, in large type",
+          "text": "Khalid’s doctor cleared light training. Today shows one session and one button.",
           "shot": "khalid/01-iphone",
           "device": "iphone",
-          "alt": "Walk log large text"
+          "alt": "Today, in large type: PulseCap on iPhone"
         },
         {
           "time": "16:00",
-          "title": "Light session plan",
-          "text": "Afternoon iPad shows today’s light weights clearly enough that he does not need his son to interpret tiny labels at the gym.",
+          "title": "Not today",
+          "text": "On a tired day he taps “Can’t train today?” and the plan waits.",
           "shot": "khalid/02-ipad",
-          "device": "ipad",
-          "alt": "Plan on iPad"
+          "device": "iphone",
+          "alt": "Not today: PulseCap on iPhone"
         },
         {
           "time": "16:40",
-          "title": "Sets done",
-          "text": "Phone logger for two machines only; he finishes, drinks water, and leaves without chasing a streak or a personal record.",
+          "title": "Light weights count",
+          "text": "Two machines, light weights, logged the same way as anyone else’s.",
           "shot": "khalid/03-iphone",
           "device": "iphone",
-          "alt": "Light sets on phone"
+          "alt": "Light weights count: PulseCap on iPhone"
         },
         {
           "time": "20:10",
-          "title": "Son checks in",
-          "text": "When his son visits they open the laptop together and skim the week at a glance — walks logged, light days honest, nothing performative.",
+          "title": "Shown to his son",
+          "text": "His son visits, and they look at the week together.",
           "shot": "khalid/04-mac",
-          "device": "mac",
-          "alt": "Week on laptop"
+          "device": "iphone",
+          "alt": "Shown to his son: PulseCap on iPhone"
         },
         {
           "time": "20:40",
-          "title": "Tomorrow ready",
-          "text": "Phone reminder set for tomorrow’s walk. He locks the screen feeling capable, not behind.",
+          "title": "Ready for next time",
+          "text": "The next session is already there. He puts the phone away.",
           "shot": "khalid/05-iphone",
           "device": "iphone",
-          "alt": "Reminder on phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Skipped walks when unsure",
-          "value": "3 / week"
-        },
-        {
-          "label": "Could read the plan",
-          "value": "Hard"
-        }
-      ],
-      "after": [
-        {
-          "label": "Walks logged",
-          "value": "5 / week"
-        },
-        {
-          "label": "Plan readable",
-          "value": "Large text"
+          "alt": "Ready for next time: PulseCap on iPhone"
         }
       ],
       "video": {
@@ -253,7 +193,7 @@
         "webm": "khalid/story.webm",
         "vtt": "khalid/story.vtt",
         "poster": "khalid/poster.jpg",
-        "transcript": "Khalid logs walks and light weights across phone and iPad, reviews with family on laptop. Fictional."
+        "transcript": "Today, in large type. Khalid’s doctor cleared light training. Today shows one session and one button. Not today. On a tired day he taps “Can’t train today?” and the plan waits. Light weights count. Two machines, light weights, logged the same way as anyone else’s. Shown to his son. His son visits, and they look at the week together. Ready for next time. The next session is already there. He puts the phone away."
       },
       "features_used": [
         "exercise-library",

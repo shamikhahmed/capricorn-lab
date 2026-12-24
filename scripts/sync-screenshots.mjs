@@ -3,7 +3,7 @@
  *
  *   node scripts/sync-screenshots.mjs
  *
- * For every Cap with a gallery: first iPhone shot in light and dark →
+ * For every Cap with a gallery: its front screen (or first iPhone shot) in light and dark →
  * assets/screenshots/<slug>.png and <slug>-dark.png (780 px wide, the size the
  * device frame renders at 2×). Windows and iOS sheets pick the one that matches
  * the active theme's base mode.
@@ -23,6 +23,11 @@ const REPO = {
   carcap: 'CarCap', cookcap: 'CookCap',
 };
 
+// The screen each app is best known by. ScentCap's own bottle, because its other screens show real brands.
+const FRONT = {
+  scentcap: 'first-run--onboarding', soulcap: 'now--now', travelcap: 'trips--trips', masterycap: 'today--today--demo.', cookcap: 'book--cover',
+};
+
 const { APPS } = await import(pathToFileURL(join(LAB, 'js', 'products.js')).href);
 let n = 0;
 for (const app of APPS) {
@@ -32,7 +37,8 @@ for (const app of APPS) {
   let man;
   try { man = JSON.parse(readFileSync(join(dir, 'gallery-manifest.json'), 'utf8')); } catch { continue; }
   for (const [theme, suffix] of [['light', ''], ['dark', '-dark']]) {
-    const shot = man.shots?.find((s) => s.theme === theme && s.device === 'iphone' && existsSync(join(dir, s.file)));
+    const own = man.shots?.filter((s) => s.theme === theme && s.device === 'iphone' && existsSync(join(dir, s.file))) || [];
+    const shot = own.find((s) => FRONT[app.slug] && s.file.includes(FRONT[app.slug])) || own[0];
     if (!shot) continue;
     const out = join(LAB, 'assets', 'screenshots', `${app.slug}${suffix}.png`);
     const src = join(dir, shot.file);

@@ -53,26 +53,6 @@
           "alt": "Inbox"
         }
       ],
-      "before": [
-        {
-          "label": "Lost ideas",
-          "value": "Daily"
-        },
-        {
-          "label": "Notes app mess",
-          "value": "Bad"
-        }
-      ],
-      "after": [
-        {
-          "label": "Captured",
-          "value": "On device"
-        },
-        {
-          "label": "Tagged",
-          "value": "By project"
-        }
-      ],
       "video": {
         "mp4": "zara/story.mp4",
         "webm": "zara/story.webm",
@@ -140,26 +120,6 @@
           "alt": "Clear"
         }
       ],
-      "before": [
-        {
-          "label": "Ideas in Slack",
-          "value": "Lost"
-        },
-        {
-          "label": "Decision log",
-          "value": "None"
-        }
-      ],
-      "after": [
-        {
-          "label": "Ideas in IdeaCap",
-          "value": "Tagged"
-        },
-        {
-          "label": "Decisions",
-          "value": "Notes"
-        }
-      ],
       "video": {
         "mp4": "kevin/story.mp4",
         "webm": "kevin/story.webm",
@@ -225,26 +185,6 @@
           "shot": "hamid/05-iphone",
           "device": "iphone",
           "alt": "Lock"
-        }
-      ],
-      "before": [
-        {
-          "label": "Ideas on paper scraps",
-          "value": "Lost"
-        },
-        {
-          "label": "Needed an account",
-          "value": "Elsewhere"
-        }
-      ],
-      "after": [
-        {
-          "label": "Seeds saved",
-          "value": "On device"
-        },
-        {
-          "label": "Accounts",
-          "value": "None"
         }
       ],
       "video": {

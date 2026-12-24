@@ -10,67 +10,47 @@
       "city": "Karachi, Pakistan",
       "goal": "PSX portfolio tracking without advice",
       "headline": "How Usman tracks without being told what to buy",
-      "summary": "Usman tracks holdings on phone, reads markets on iPad, reviews on laptop — LedgerCap tracks, never advises.",
+      "summary": "Usman keeps two brokers and two funds in one ledger. LedgerCap counts. It does not advise.",
       "day": [
         {
           "time": "09:15",
-          "title": "Open wealth",
-          "text": "After chai Usman opens wealth on his phone — positions in one portfolio, not four notebooks and a calculator app.",
+          "title": "Everything in one number",
+          "text": "After chai Usman opens LedgerCap. Two brokers and two funds, added up in rupees.",
           "shot": "usman/01-iphone",
           "device": "iphone",
-          "alt": "Wealth on phone"
+          "alt": "Everything in one number: LedgerCap on iPhone"
         },
         {
           "time": "11:00",
-          "title": "Watchlist",
-          "text": "Watchlist on the same phone holds fictional symbols he tracks; LedgerCap tracks, it does not tip or whisper buys.",
+          "title": "Two he is watching",
+          "text": "The watchlist holds two companies and the price he is waiting for.",
           "shot": "usman/02-iphone",
           "device": "iphone",
-          "alt": "Watchlist"
+          "alt": "Two he is watching: LedgerCap on iPhone"
         },
         {
           "time": "15:30",
-          "title": "iPad markets",
-          "text": "After close he reads markets on the iPad with tea — calm scan, no pushy “trade now” chrome.",
+          "title": "By sector",
+          "text": "On the iPad he reads his holdings grouped by sector. Prices can be delayed, and the app says so.",
           "shot": "usman/03-ipad",
           "device": "ipad",
-          "alt": "Markets on iPad"
+          "alt": "By sector: LedgerCap on iPad"
         },
         {
           "time": "21:00",
-          "title": "Laptop dividends",
-          "text": "Dividend log on the laptop catches what the broker statements bury in PDFs; illustrative figures only.",
+          "title": "What was paid",
+          "text": "The dividends page shows what each company paid this year and what is expected.",
           "shot": "usman/04-mac",
           "device": "mac",
-          "alt": "Dividends on laptop"
+          "alt": "What was paid: LedgerCap on laptop"
         },
         {
           "time": "21:40",
-          "title": "Paper trade note",
-          "text": "A paper trade on the laptop is practice only — he notes the thesis and closes the lid without placing anything real.",
+          "title": "Practise first",
+          "text": "Paper trading uses pretend money and stays away from his real ledger.",
           "shot": "usman/05-mac",
           "device": "mac",
-          "alt": "Paper trade"
-        }
-      ],
-      "before": [
-        {
-          "label": "Positions across notebooks",
-          "value": "4"
-        },
-        {
-          "label": "Dividend log",
-          "value": "Missing"
-        }
-      ],
-      "after": [
-        {
-          "label": "Positions",
-          "value": "One portfolio"
-        },
-        {
-          "label": "Dividends",
-          "value": "Logged"
+          "alt": "Practise first: LedgerCap on laptop"
         }
       ],
       "video": {
@@ -78,7 +58,7 @@
         "webm": "usman/story.webm",
         "vtt": "usman/story.vtt",
         "poster": "usman/poster.jpg",
-        "transcript": "Usman tracks on phone, markets on iPad, dividends on laptop. No advice. Fictional."
+        "transcript": "Everything in one number. After chai Usman opens LedgerCap. Two brokers and two funds, added up in rupees. Two he is watching. The watchlist holds two companies and the price he is waiting for. By sector. On the iPad he reads his holdings grouped by sector. Prices can be delayed, and the app says so. What was paid. The dividends page shows what each company paid this year and what is expected. Practise first. Paper trading uses pretend money and stays away from his real ledger."
       },
       "features_used": [
         "psx-holdings",
@@ -96,69 +76,49 @@
       "name": "Nida Khan",
       "age": 30,
       "city": "Islamabad, Pakistan",
-      "goal": "Funds and a monthly SIP log",
-      "headline": "How Nida logs SIPs without spreadsheets",
-      "summary": "Nida logs SIPs on phone, reviews funds on iPad, monthly summary on laptop.",
+      "goal": "Funds and one purchase a month",
+      "headline": "How Nida logs her monthly fund purchase",
+      "summary": "Nida writes one line a month and always knows where she stands.",
       "day": [
         {
           "time": "08:00",
-          "title": "SIP tick",
-          "text": "Salary day: Nida ticks the SIP on her phone so the line lives in the app, not in a buried email receipt.",
+          "title": "Write it down",
+          "text": "On salary day Nida adds her monthly fund purchase. It becomes one line in the list.",
           "shot": "nida/01-iphone",
           "device": "iphone",
-          "alt": "SIP on phone"
+          "alt": "Write it down: LedgerCap on iPhone"
         },
         {
           "time": "13:00",
-          "title": "Funds on iPad",
-          "text": "Fund list on the iPad at lunch — NAVs visible, no lecture about what she “should” buy.",
+          "title": "Two funds",
+          "text": "Each fund shows its price per unit and what she has put in.",
           "shot": "nida/02-ipad",
           "device": "ipad",
-          "alt": "Funds on iPad"
+          "alt": "Two funds: LedgerCap on iPad"
         },
         {
           "time": "19:00",
-          "title": "Monthly laptop",
-          "text": "Month summary on the laptop replaces the spreadsheet she always meant to update on Sundays.",
+          "title": "How it is going",
+          "text": "The performance page replaces the spreadsheet she meant to update on Sundays.",
           "shot": "nida/03-mac",
           "device": "mac",
-          "alt": "Monthly on laptop"
+          "alt": "How it is going: LedgerCap on laptop"
         },
         {
           "time": "19:40",
-          "title": "Watchlist trim",
-          "text": "Watchlist trimmed on the laptop; fewer tickers, clearer intent, still zero advice.",
+          "title": "A shorter list",
+          "text": "She trims the watchlist to the two she truly follows.",
           "shot": "nida/04-mac",
           "device": "mac",
-          "alt": "Watchlist"
+          "alt": "A shorter list: LedgerCap on laptop"
         },
         {
           "time": "20:00",
-          "title": "Phone lock",
-          "text": "Phone confirms the SIP line before she puts the device face-down. The SIP is a line, not a lecture.",
+          "title": "Done for the month",
+          "text": "One look at the total, then the phone goes face down.",
           "shot": "nida/05-iphone",
           "device": "iphone",
-          "alt": "Confirm"
-        }
-      ],
-      "before": [
-        {
-          "label": "SIP proof",
-          "value": "In email"
-        },
-        {
-          "label": "Fund list",
-          "value": "Messy"
-        }
-      ],
-      "after": [
-        {
-          "label": "SIP log",
-          "value": "In app"
-        },
-        {
-          "label": "Funds",
-          "value": "Listed"
+          "alt": "Done for the month: LedgerCap on iPhone"
         }
       ],
       "video": {
@@ -166,13 +126,13 @@
         "webm": "nida/story.webm",
         "vtt": "nida/story.vtt",
         "poster": "nida/poster.jpg",
-        "transcript": "Nida logs SIPs on phone, funds on iPad, month on laptop. Fictional."
+        "transcript": "Write it down. On salary day Nida adds her monthly fund purchase. It becomes one line in the list. Two funds. Each fund shows its price per unit and what she has put in. How it is going. The performance page replaces the spreadsheet she meant to update on Sundays. A shorter list. She trims the watchlist to the two she truly follows. Done for the month. One look at the total, then the phone goes face down."
       },
       "features_used": [
         "mutual-funds",
         "net-worth-pkr"
       ],
-      "quote": "The SIP is a line, not a lecture.",
+      "quote": "One line a month. That is all.",
       "fictional": true,
       "needs": [
         "money"
@@ -183,69 +143,49 @@
       "name": "Raza Ahmed",
       "age": 63,
       "city": "Lahore, Pakistan",
-      "goal": "Retirement holdings and dividends, large text",
+      "goal": "Retirement holdings and dividends he can read",
       "headline": "How Raza keeps retirement holdings readable",
-      "summary": "Raza uses large text on phone, iPad with his daughter, laptop for dividend history.",
+      "summary": "Raza swaps a drawer of statements for one page his daughter can read too.",
       "day": [
         {
           "time": "10:00",
-          "title": "Large-text wealth",
-          "text": "Raza opens wealth on his iPhone at large text — retirement holdings readable without asking his daughter to translate pixels.",
+          "title": "Large and clear",
+          "text": "Raza opens the app and reads the total without looking for his glasses.",
           "shot": "raza/01-iphone",
           "device": "iphone",
-          "alt": "Large text wealth"
+          "alt": "Large and clear: LedgerCap on iPhone"
         },
         {
           "time": "15:00",
-          "title": "Daughter on iPad",
-          "text": "Together on the iPad they review the portfolio; she can see it without taking the paper file away.",
+          "title": "Shown to his daughter",
+          "text": "On the iPad his daughter can see every holding, and the paper file stays in the drawer.",
           "shot": "raza/02-ipad",
           "device": "ipad",
-          "alt": "Review on iPad"
+          "alt": "Shown to his daughter: LedgerCap on iPad"
         },
         {
           "time": "19:00",
-          "title": "Dividend history",
-          "text": "Dividend history on the laptop replaces a drawer of statements; informational, not advisory.",
+          "title": "A drawer less",
+          "text": "Dividend history by company, instead of a drawer full of statements.",
           "shot": "raza/03-mac",
           "device": "mac",
-          "alt": "Dividends"
+          "alt": "A drawer less: LedgerCap on laptop"
         },
         {
           "time": "19:45",
-          "title": "Announcements",
-          "text": "Announcements on the laptop stay informational — he reads, he does not get hustled into a product.",
+          "title": "Company news",
+          "text": "Bonus shares and dates for what he owns. Something to read, not something to act on.",
           "shot": "raza/04-mac",
           "device": "mac",
-          "alt": "Announcements"
+          "alt": "Company news: LedgerCap on laptop"
         },
         {
           "time": "20:10",
-          "title": "Phone goodnight",
-          "text": "Phone locks. Holdings stay visible. Pride stays quiet.",
+          "title": "Good night",
+          "text": "Same number as this morning. That is a good evening.",
           "shot": "raza/05-iphone",
           "device": "iphone",
-          "alt": "Phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Statements in drawers",
-          "value": "Years"
-        },
-        {
-          "label": "Could read the app",
-          "value": "Hard"
-        }
-      ],
-      "after": [
-        {
-          "label": "Holdings visible",
-          "value": "Large text"
-        },
-        {
-          "label": "Dividends",
-          "value": "History"
+          "alt": "Good night: LedgerCap on iPhone"
         }
       ],
       "video": {
@@ -253,7 +193,7 @@
         "webm": "raza/story.webm",
         "vtt": "raza/story.vtt",
         "poster": "raza/poster.jpg",
-        "transcript": "Raza uses large text on phone, reviews on iPad, dividends on laptop. Fictional."
+        "transcript": "Large and clear. Raza opens the app and reads the total without looking for his glasses. Shown to his daughter. On the iPad his daughter can see every holding, and the paper file stays in the drawer. A drawer less. Dividend history by company, instead of a drawer full of statements. Company news. Bonus shares and dates for what he owns. Something to read, not something to act on. Good night. Same number as this morning. That is a good evening."
       },
       "features_used": [
         "psx-holdings",

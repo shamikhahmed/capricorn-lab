@@ -1,8 +1,9 @@
 /**
  * Story pages for Cap mini-sites — loaded by build-minisites.mjs.
  */
-import { existsSync, mkdirSync, readFileSync, readdirSync, cpSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, cpSync, writeFileSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { DECKS } from './deck-copy.mjs';
 
 const NEEDS = ['family', 'health', 'money', 'travel', 'learning', 'fun'];
 const STORY_DISCLAIMER = 'Illustrative story. People and data are fictional.';
@@ -56,6 +57,7 @@ function storyMediaSrc(rel, existsFn) {
 function copyStoryAssets(bundle, contentDir, outSlugDir) {
   const srcRoot = join(contentDir, 'stories', bundle.slug);
   const destRoot = join(outSlugDir, 'stories', 'media');
+  rmSync(destRoot, { recursive: true, force: true }); // old pictures must not stay online
   mkdirSync(destRoot, { recursive: true });
   for (const p of bundle.personas) {
     const sub = personaShortId(p.id);
@@ -105,6 +107,8 @@ export function buildStoriesForApp(app, bundle, ctx) {
       ? { device: heroDevice, src: `../media/${heroShot.shot}${heroExt}`, screen: heroShot.title, w: heroW, h: heroH, theme: 'light' }
       : null;
 
+    // The viewer counts pictures, not steps, so a step without one must not shift the rest.
+    const pictured = p.day.filter((s) => existsMedia(`${s.shot}.webp`) || existsMedia(`${s.shot}.png`));
     const timeline = p.day
       .map((step, si) => {
         const rel = storyMediaSrc(step.shot, existsMedia);
@@ -112,9 +116,9 @@ export function buildStoriesForApp(app, bundle, ctx) {
         const device = normDevice(step.device);
         const [dw, dh] = deviceDims[device];
         const img = rel && ext
-          ? `<button type="button" class="shot story-shot" data-story-i="${si}" aria-label="${esc(step.title)} — open larger">
+          ? `<button type="button" class="shot story-shot" data-story-i="${pictured.indexOf(step)}" aria-label="${esc(step.title)} — open larger">
           ${deviceFigure({ device, src: `../media/${step.shot}${ext}`, screen: step.title, w: dw, h: dh }, '')}</button>`
-          : `<div class="story-shot__ph" role="status">Screenshot pending capture</div>`;
+          : ''; // no picture was taken: the words stand alone, never an empty frame
         return `<li class="story-step story-step--${device}${si % 2 ? ' story-step--alt' : ''}">
           <time datetime="${esc(step.time)}">${esc(step.time)} <span class="story-step__device">${device === 'mac' ? 'Mac' : device === 'ipad' ? 'iPad' : 'iPhone'}</span></time>
           <div class="story-step__body prose">
@@ -126,9 +130,6 @@ export function buildStoriesForApp(app, bundle, ctx) {
       })
       .join('');
 
-    const beforeCol = p.before.map((m) => `<div class="metric"><span class="metric__val">${esc(m.value)}</span><span class="metric__lbl">${esc(m.label)}</span></div>`).join('');
-    const afterCol = p.after.map((m) => `<div class="metric"><span class="metric__val">${esc(m.value)}</span><span class="metric__lbl">${esc(m.label)}</span></div>`).join('');
-
     const chips = p.features_used
       .map((fid) => `<a class="story-chip" href="/apps/${esc(app.slug)}/#feat-${esc(fid)}">${featureLabel(app, fid, esc)}</a>`)
       .join('');
@@ -138,7 +139,7 @@ export function buildStoriesForApp(app, bundle, ctx) {
     const vtt = p.video?.vtt && existsMedia(p.video.vtt) ? `../media/${p.video.vtt}` : '';
 
     const videoBlock = `<section class="section story-video" aria-labelledby="watch-h">
-      <div class="section__head"><div><h2 id="watch-h">Watch it</h2><p>A day across devices — silent walkthrough with captions. No autoplay with sound.</p></div></div>
+      <div class="section__head"><div><h2 id="watch-h">Watch it</h2><p>The same day as a short silent film.</p></div></div>
       ${hasVideo
         ? `<figure class="story-video__fig">
           <video controls playsinline preload="none" ${poster ? `poster="${esc(poster)}"` : ''} width="960" height="540">
@@ -156,7 +157,7 @@ export function buildStoriesForApp(app, bundle, ctx) {
 <body data-app="${esc(app.slug)}" data-story="1">
 ${topbar(app, true, true)}
 <main id="main" class="story-main">
-  <p class="story-fictional"><span class="chip">Illustrative story</span> ${esc(bundle.disclaimer || STORY_DISCLAIMER)}</p>
+  <p class="story-fictional">A made-up example. The screens are real, filled with sample data.</p>
   <section class="story-hero" aria-labelledby="story-h1">
     <div class="story-hero__text prose">
       <p class="eyebrow">${esc(app.name)} · ${esc(p.city)}</p>
@@ -164,23 +165,15 @@ ${topbar(app, true, true)}
       <p class="hero__lead">${esc(p.summary)}</p>
       <figure class="persona-card card" aria-label="Fictional persona">
         <span class="persona-card__av" aria-hidden="true">${esc(initials(p.name))}</span>
-        <span class="persona-card__meta"><strong>${esc(p.name)}</strong>, ${p.age} <span class="chip chip--sm">Fictional</span><br>${esc(p.goal)}</span>
-        <blockquote class="persona-card__quote">“${esc(p.quote)}”</blockquote>
+        <span class="persona-card__meta"><strong>${esc(p.name)}</strong>, ${p.age}<br>${esc(p.goal)}</span>
+        <blockquote class="persona-card__quote">${esc(p.quote)}</blockquote>
       </figure>
     </div>
     ${heroDev ? `<div class="story-hero__shot">${deviceFigure(heroDev, 'eager')}</div>` : ''}
   </section>
 
-  <section class="section story-compare" aria-labelledby="compare-h">
-    <div class="section__head"><div><h2 id="compare-h">Before and after</h2><p>Made-up numbers for a fictional week — not a real customer case.</p></div></div>
-    <div class="story-compare__grid">
-      <div class="card story-compare__col"><h3>Before</h3>${beforeCol}</div>
-      <div class="card story-compare__col story-compare__col--after"><h3>After ${esc(app.name)}</h3>${afterCol}</div>
-    </div>
-  </section>
-
   <section class="section story-day" aria-labelledby="day-h">
-    <div class="section__head"><div><h2 id="day-h">A fictional day with ${esc(p.name.split(' ')[0])}</h2><p>Sample screens for the story — not a recorded real session.</p></div></div>
+    <div class="section__head"><div><h2 id="day-h">A fictional day with ${esc(p.name.split(' ')[0])}</h2><p>Real screens from the app, filled with sample data.</p></div></div>
     <ol class="story-timeline">${timeline}</ol>
   </section>
 
@@ -199,7 +192,7 @@ ${topbar(app, true, true)}
   <p class="story-fictional story-fictional--foot">${esc(bundle.disclaimer)}</p>
 </main>
 <footer class="foot">
-  <nav class="foot__links" aria-label="Footer"><a href="/apps/${esc(app.slug)}/">${esc(app.name)}</a><a href="/stories/">All examples</a><a href="/apps/">All Caps</a><a href="/">Capricorn OS</a></nav>
+  <nav class="foot__links" aria-label="Footer"><a href="/apps/${esc(app.slug)}/">${esc(app.name)}</a><a href="/stories/">All examples</a><a href="/apps/">All apps</a><a href="/">Capricorn OS</a></nav>
   <p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p>
 </footer>
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
@@ -208,7 +201,7 @@ ${topbar(app, true, true)}
   <figure><img id="lbImg" alt="" decoding="async"><figcaption id="lbCap"></figcaption></figure>
   <button type="button" class="lightbox__nav lightbox__nav--next" data-lb="1" aria-label="Next">›</button>
 </dialog>
-<script type="application/json" id="story-shots">${JSON.stringify(p.day.map((s) => ({ title: s.title, alt: s.alt, src: existsMedia(`${s.shot}.webp`) ? `../media/${s.shot}.webp` : existsMedia(`${s.shot}.png`) ? `../media/${s.shot}.png` : '' }))).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="story-shots">${JSON.stringify(pictured.map((s) => ({ title: s.title, alt: s.alt, src: existsMedia(`${s.shot}.webp`) ? `../media/${s.shot}.webp` : existsMedia(`${s.shot}.png`) ? `../media/${s.shot}.png` : '' }))).replace(/</g, '\\u003c')}</script>
 <script src="/apps/assets/minisite.js" defer></script>
 </body>
 </html>`;
@@ -229,13 +222,13 @@ export function renderWhoUses(app, bundle, esc) {
       <span class="persona-teaser__body">
         <strong>${esc(p.name)}</strong><span class="persona-teaser__meta">${p.age} · ${esc(p.city)}</span>
         <span class="persona-teaser__goal">${esc(p.goal)}</span>
-        <span class="persona-teaser__quote">“${esc(p.quote)}”</span>
+        <span class="persona-teaser__quote">${esc(p.quote)}</span>
       </span>
     </a>`,
     )
     .join('');
   return `<section class="section" id="stories" aria-labelledby="who-h">
-    <div class="section__head"><div><h2 id="who-h">Example days with ${esc(app.name)}</h2><p>Fictional walkthroughs — people, screenshots, and numbers are made up for the story.</p></div><a class="btn btn--ghost btn--sm" href="/stories/?app=${esc(app.slug)}">All examples</a></div>
+    <div class="section__head"><div><h2 id="who-h">Example days with ${esc(app.name)}</h2><p>The people are made up. The screens are real, filled with sample data.</p></div><a class="btn btn--ghost btn--sm" href="/stories/?app=${esc(app.slug)}">All examples</a></div>
     <div class="persona-grid">${cards}</div>
   </section>`;
 }
@@ -243,16 +236,17 @@ export function renderWhoUses(app, bundle, esc) {
 export function renderStoriesIndex(allEntries, APPS, versions, ctx) {
   const { BASE, esc, head, topbar, pal } = ctx;
   if (!pal?.light?.bg) throw new Error('renderStoriesIndex requires ctx.pal from build-minisites');
+  allEntries = allEntries.filter(({ app }) => !app.wip || app.privateBeta); // retired apps keep their pages but leave the list
   const cards = allEntries
     .map(({ app, persona, bundle }) => {
       const needs = (persona.needs || []).join(' ');
       return `<li class="story-index__item" data-needs="${esc(needs)}" data-app="${esc(app.slug)}" data-search="${esc(`${persona.name} ${persona.city} ${persona.goal} ${persona.headline} ${app.name}`.toLowerCase())}">
         <a class="story-index__link card" href="/apps/${esc(app.slug)}/stories/${esc(persona.id)}/">
-          <span class="persona-teaser__av" aria-hidden="true">${esc(initials(persona.name))}</span>
+          ${DECKS[app.slug] ? `<img class="story-index__obj" src="/apps/assets/objects/${esc(app.slug)}-sq.webp" alt="" width="72" height="72" loading="lazy">` : `<img class="story-index__obj" src="/apps/assets/icons/${esc(app.slug)}.svg" alt="" width="72" height="72" loading="lazy">`}
           <span>
             <span class="eyebrow">${esc(app.name)}</span>
             <strong class="story-index__title">${esc(persona.headline)}</strong>
-            <span class="persona-teaser__meta">${esc(persona.name)}, ${persona.age} · ${esc(persona.city)} · <span class="chip chip--sm">Fictional</span></span>
+            <span class="persona-teaser__meta">${esc(persona.name)}, ${persona.age}, ${esc(persona.city)}</span>
           </span>
         </a>
       </li>`;
@@ -267,20 +261,18 @@ export function renderStoriesIndex(allEntries, APPS, versions, ctx) {
 
   const exampleCount = allEntries.length;
 
-  return `${head({ title: 'Example stories — Capricorn Caps', desc: 'Fictional example days with each Cap. People, screenshots, and numbers are made up — not real customer stories.', canonical: `${BASE}/stories/`, og: `${BASE}/assets/og.png`, pal })}
+  return `${head({ title: 'A day with the apps | Capricorn Systems', desc: 'One ordinary day with each app. The people are made up, the screens are real and show sample data. These are not customer stories.', canonical: `${BASE}/stories/`, og: `${BASE}/assets/og.png`, pal })}
 <body data-stories-index="1">
 ${topbar(null, false)}
 <main id="main">
-  <p class="story-fictional story-fictional--index"><span class="chip">Illustrative story</span> ${esc(STORY_DISCLAIMER)}</p>
   <section class="hero hero--index" aria-labelledby="h1">
     <div class="hero__text prose">
-      <p class="eyebrow">Capricorn Systems</p>
-      <h1 id="h1">Example stories</h1>
-      <p class="hero__lead">${exampleCount} fictional walkthroughs across the live Caps — one persona per app, three per Cap. People, screenshots, and numbers are made up, not real customers or case studies.</p>
+      <h1 id="h1">A day with the apps</h1>
+      <p class="hero__lead">${exampleCount} made-up people, one ordinary day each. The screens are real and filled with sample data.</p>
     </div>
   </section>
   <section class="section story-index" aria-labelledby="find-h">
-    <div class="section__head"><div><h2 id="find-h">Find an example</h2><p id="storyCount" aria-live="polite">${exampleCount} examples · filter by need or app</p></div></div>
+    <div class="section__head"><div><h2 id="find-h">Find an example</h2><p id="storyCount" aria-live="polite">${exampleCount} examples</p></div></div>
     <label class="story-search">
       <span class="visually-hidden">Search examples</span>
       <input type="search" id="storySearch" enterkeyhint="search" autocomplete="off" placeholder="Search by name, city or app">
@@ -297,7 +289,7 @@ ${topbar(null, false)}
     <ul class="story-index__list" id="storyList">${cards}</ul>
   </section>
 </main>
-<footer class="foot"><nav class="foot__links" aria-label="Footer"><a href="/apps/">All Caps</a><a href="/">Capricorn OS</a><a href="/support.html">Support</a></nav><p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p></footer>
+<footer class="foot"><nav class="foot__links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/">Capricorn OS</a><a href="/support.html">Support</a></nav><p class="foot__fine">© ${new Date().getFullYear()} Capricorn Systems, Karachi.</p></footer>
 <script src="/apps/assets/minisite.js" defer></script>
 </body>
 </html>`;

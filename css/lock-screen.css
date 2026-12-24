@@ -267,6 +267,7 @@
 .lock-screen--three .lock-screen__eyebrow,
 .lock-screen--three .lock-screen__title,
 .lock-screen--three .lock-screen__tagline,
+.lock-screen--three .lock-screen__value,
 .lock-screen--three .lock-screen__proof,
 .lock-screen--three .lock-screen__unlock,
 .lock-screen--three .lock-screen__hint,
@@ -662,6 +663,15 @@
   line-height: 1.45;
   opacity: 0.88;
   max-width: 28ch;
+}
+
+.lock-screen__value {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  opacity: 0.72;
+  max-width: 36ch;
+  text-align: center;
 }
 
 .lock-screen__pitch {

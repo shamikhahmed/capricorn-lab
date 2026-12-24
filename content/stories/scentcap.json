@@ -8,69 +8,49 @@
       "name": "Hira Naz",
       "age": 28,
       "city": "Lahore, Pakistan",
-      "goal": "What to wear today by weather",
+      "goal": "Something to wear today, from what she owns",
       "headline": "How Hira picks a scent before she leaves",
-      "summary": "Hira checks Today on phone, browses collection on iPad, journals notes on laptop.",
+      "summary": "Hira owns twelve bottles and wears two. Today helps with the other ten.",
       "day": [
         {
           "time": "08:10",
-          "title": "Today pick",
-          "text": "Hira opens Today on her phone — weather first, then a bottle suggestion she can accept or ignore in under a minute.",
+          "title": "Before she leaves",
+          "text": "Hira opens ScentCap at the door. It works from the bottles she already owns.",
           "shot": "hira/01-iphone",
           "device": "iphone",
-          "alt": "Today on phone"
+          "alt": "Before she leaves: ScentCap on iPhone"
         },
         {
           "time": "08:20",
-          "title": "Bottle confirm",
-          "text": "Bottle detail on the phone before it goes in the bag; notes from last wear stop her guessing in the hallway mirror.",
+          "title": "A work day",
+          "text": "Afternoon, work, smart casual, fresh. Four taps, and one bottle comes back.",
           "shot": "hira/02-iphone",
           "device": "iphone",
-          "alt": "Bottle detail"
+          "alt": "A work day: ScentCap on iPhone"
         },
         {
           "time": "18:00",
-          "title": "iPad collection",
-          "text": "Evening iPad browse through the collection feels like opening the cupboard without standing in front of it forever.",
+          "title": "The other ten",
+          "text": "On the iPad, Insights show how much of her shelf she has worn at least once.",
           "shot": "hira/03-ipad",
           "device": "ipad",
-          "alt": "Collection on iPad"
+          "alt": "The other ten: ScentCap on iPad"
         },
         {
           "time": "21:00",
-          "title": "Laptop notes",
-          "text": "Occasion notes on the laptop capture weddings and office days so next time is not a blank memory.",
+          "title": "For the evening",
+          "text": "On the laptop she asks the advisor again, for dinner this time.",
           "shot": "hira/04-mac",
           "device": "mac",
-          "alt": "Notes on laptop"
+          "alt": "For the evening: ScentCap on laptop"
         },
         {
           "time": "21:30",
-          "title": "Calendar",
-          "text": "Wear calendar on the laptop shows the week; she closes it knowing the decision took two minutes, not fifteen.",
+          "title": "The month in dots",
+          "text": "The diary shows every day she wore something.",
           "shot": "hira/05-mac",
           "device": "mac",
-          "alt": "Calendar"
-        }
-      ],
-      "before": [
-        {
-          "label": "Decision time",
-          "value": "15 min"
-        },
-        {
-          "label": "Notes",
-          "value": "In head"
-        }
-      ],
-      "after": [
-        {
-          "label": "Decision time",
-          "value": "2 min"
-        },
-        {
-          "label": "Notes",
-          "value": "Saved"
+          "alt": "The month in dots: ScentCap on laptop"
         }
       ],
       "video": {
@@ -78,14 +58,14 @@
         "webm": "hira/story.webm",
         "vtt": "hira/story.vtt",
         "poster": "hira/poster.jpg",
-        "transcript": "Hira picks on phone, browses on iPad, notes on laptop. Fictional."
+        "transcript": "Before she leaves. Hira opens ScentCap at the door. It works from the bottles she already owns. A work day. Afternoon, work, smart casual, fresh. Four taps, and one bottle comes back. The other ten. On the iPad, Insights show how much of her shelf she has worn at least once. For the evening. On the laptop she asks the advisor again, for dinner this time. The month in dots. The diary shows every day she wore something."
       },
       "features_used": [
         "today-picks",
         "bottle-catalog",
         "wear-log"
       ],
-      "quote": "Weather first. Then the bottle.",
+      "quote": "I wear what I own now.",
       "fictional": true,
       "needs": [
         "fun"
@@ -98,67 +78,47 @@
       "city": "London, UK",
       "goal": "Collection and decants tracked",
       "headline": "How James stopped losing decants",
-      "summary": "James logs decants on phone, collection on iPad, analytics on laptop.",
+      "summary": "James buys small decants and forgets them. The collection remembers.",
       "day": [
         {
           "time": "07:30",
-          "title": "Add decant",
-          "text": "Before the commute James adds a decant on his phone so it has a home — not another orphan vial in the desk drawer.",
+          "title": "Start with one",
+          "text": "James adds the decant from his coat pocket first. It stops being a mystery vial.",
           "shot": "james/01-iphone",
           "device": "iphone",
-          "alt": "Add on phone"
+          "alt": "Start with one: ScentCap on iPhone"
         },
         {
           "time": "12:00",
-          "title": "Collection iPad",
-          "text": "Lunchtime iPad collection view shows what he actually owns versus what he thinks he owns.",
+          "title": "What it adds up to",
+          "text": "At lunch he sees the whole collection as numbers: how many, how much, how often.",
           "shot": "james/02-ipad",
           "device": "ipad",
-          "alt": "Collection"
+          "alt": "What it adds up to: ScentCap on iPad"
         },
         {
           "time": "20:00",
-          "title": "Analytics laptop",
-          "text": "Laptop analytics are illustrative only; he uses them to notice gaps, not to chase a score.",
+          "title": "Easy at the office",
+          "text": "He sets the most sprays he wants at work, and the picks respect it.",
           "shot": "james/03-mac",
           "device": "mac",
-          "alt": "Analytics"
+          "alt": "Easy at the office: ScentCap on laptop"
         },
         {
           "time": "20:40",
-          "title": "Advisor",
-          "text": "Rules-based advisor tips on the laptop — not magic, just cues he can dismiss without guilt.",
+          "title": "Ask before buying",
+          "text": "The advisor finds something for a warm evening. He already had it.",
           "shot": "james/04-mac",
           "device": "mac",
-          "alt": "Advisor"
+          "alt": "Ask before buying: ScentCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Phone check",
-          "text": "Phone Today for tomorrow’s wear. The decant finally has a row in the catalogue.",
+          "title": "Its turn",
+          "text": "The decant finally has a dot in the diary.",
           "shot": "james/05-iphone",
           "device": "iphone",
-          "alt": "Today"
-        }
-      ],
-      "before": [
-        {
-          "label": "Lost decants",
-          "value": "Monthly"
-        },
-        {
-          "label": "Collection count",
-          "value": "Guess"
-        }
-      ],
-      "after": [
-        {
-          "label": "Decants logged",
-          "value": "All"
-        },
-        {
-          "label": "Count",
-          "value": "Exact"
+          "alt": "Its turn: ScentCap on iPhone"
         }
       ],
       "video": {
@@ -166,7 +126,7 @@
         "webm": "james/story.webm",
         "vtt": "james/story.vtt",
         "poster": "james/poster.jpg",
-        "transcript": "James logs on phone, collection on iPad, analytics on laptop. Fictional."
+        "transcript": "Start with one. James adds the decant from his coat pocket first. It stops being a mystery vial. What it adds up to. At lunch he sees the whole collection as numbers: how many, how much, how often. Easy at the office. He sets the most sprays he wants at work, and the picks respect it. Ask before buying. The advisor finds something for a warm evening. He already had it. Its turn. The decant finally has a dot in the diary."
       },
       "features_used": [
         "bottle-catalog",
@@ -184,69 +144,49 @@
       "name": "Saad Alami",
       "age": 33,
       "city": "Dubai, UAE",
-      "goal": "Gift ideas with occasion notes",
-      "headline": "How Saad remembers what he already gifted",
-      "summary": "Saad notes gifts on phone, browses on iPad with his partner, plans on laptop.",
+      "goal": "What he wore, and to which dinner",
+      "headline": "How Saad remembers what he wore",
+      "summary": "Saad keeps a short diary, so he does not wear or buy the same thing twice.",
       "day": [
         {
           "time": "09:00",
-          "title": "Note a gift",
-          "text": "After shopping Saad notes a gift on his phone — who, when, which bottle — so he stops accidentally regifting.",
+          "title": "Write it down",
+          "text": "Saad logs what he wore to dinner, while he still remembers.",
           "shot": "saad/01-iphone",
           "device": "iphone",
-          "alt": "Gift note"
+          "alt": "Write it down: ScentCap on iPhone"
         },
         {
           "time": "16:00",
-          "title": "Browse together",
-          "text": "Sofa iPad browse with his partner; they laugh at old notes and mark occasions without opening a chat archaeology dig.",
+          "title": "Choose together",
+          "text": "On the sofa he and his wife pick the mood on the iPad and see what it suggests.",
           "shot": "saad/02-ipad",
           "device": "ipad",
-          "alt": "Browse on iPad"
+          "alt": "Choose together: ScentCap on iPad"
         },
         {
           "time": "20:00",
-          "title": "Laptop plan",
-          "text": "Laptop occasion list for the season; birthdays and dinners planned without relying on memory alone.",
+          "title": "Which nights",
+          "text": "The diary shows what he wore to the last few dinners.",
           "shot": "saad/03-mac",
           "device": "mac",
-          "alt": "Occasions"
+          "alt": "Which nights: ScentCap on laptop"
         },
         {
           "time": "20:30",
-          "title": "Today test",
-          "text": "Today on the laptop for the weekend test wear; weather and notes in one calm screen.",
+          "title": "What gets noticed",
+          "text": "Insights count the compliments he wrote down.",
           "shot": "saad/04-mac",
           "device": "mac",
-          "alt": "Today"
+          "alt": "What gets noticed: ScentCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Phone",
-          "text": "Phone confirms the gift note. He will not buy the same bottle twice for the same cousin.",
+          "title": "Not twice",
+          "text": "In the shop he checks first. He owns it already.",
           "shot": "saad/05-iphone",
           "device": "iphone",
-          "alt": "Confirm"
-        }
-      ],
-      "before": [
-        {
-          "label": "Regifts",
-          "value": "Awkward"
-        },
-        {
-          "label": "Occasion memory",
-          "value": "Gone"
-        }
-      ],
-      "after": [
-        {
-          "label": "Gift log",
-          "value": "Notes"
-        },
-        {
-          "label": "Occasions",
-          "value": "Tagged"
+          "alt": "Not twice: ScentCap on iPhone"
         }
       ],
       "video": {
@@ -254,13 +194,13 @@
         "webm": "saad/story.webm",
         "vtt": "saad/story.vtt",
         "poster": "saad/poster.jpg",
-        "transcript": "Saad notes gifts on phone, browses on iPad, plans on laptop. Fictional."
+        "transcript": "Write it down. Saad logs what he wore to dinner, while he still remembers. Choose together. On the sofa he and his wife pick the mood on the iPad and see what it suggests. Which nights. The diary shows what he wore to the last few dinners. What gets noticed. Insights count the compliments he wrote down. Not twice. In the shop he checks first. He owns it already."
       },
       "features_used": [
         "bottle-catalog",
         "wear-log"
       ],
-      "quote": "I stopped regifting the same bottle.",
+      "quote": "I already own that one.",
       "fictional": true,
       "needs": [
         "fun",

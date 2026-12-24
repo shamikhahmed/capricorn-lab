@@ -31,7 +31,7 @@ const WIDGET_TEASE = {
   },
   ledgercap: {
     title: 'Paper terminal vibes.',
-    body: 'ENGRO won\'t move in a widget. Download LedgerCap and track PSX wealth where it\'s real.',
+    body: 'ENGRO won\'t move in a widget. LedgerCap tracks PSX for real. It is in private beta.',
   },
   deeponycap: {
     title: 'Those pieces aren\'t yours.',

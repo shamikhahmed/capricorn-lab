@@ -8,69 +8,49 @@
       "name": "Ahmed Iqbal",
       "age": 20,
       "city": "Lahore, Pakistan",
-      "goal": "Trading basics in Roman Urdu",
+      "goal": "How trading works, in Roman Urdu",
       "headline": "How Ahmed learns without fake tips",
-      "summary": "Ahmed studies Campus on phone, practices on iPad, reviews records on laptop — education, not advice.",
+      "summary": "Ahmed learns the basics in Roman Urdu. Education, not advice.",
       "day": [
         {
           "time": "09:00",
-          "title": "Campus phone",
-          "text": "Ahmed opens Campus on his phone in Roman Urdu — trading basics without fake tips or English-only gatekeeping.",
+          "title": "Roman Urdu first",
+          "text": "Ahmed opens Campus on the way to work and reads it in Roman Urdu.",
           "shot": "ahmed/01-iphone",
           "device": "iphone",
-          "alt": "Campus on phone"
+          "alt": "Roman Urdu first: MasteryCap on iPhone"
         },
         {
           "time": "14:00",
-          "title": "Practice iPad",
-          "text": "iPad practice lab in the afternoon; he tries a scenario, logs the attempt, leaves ego outside the room.",
+          "title": "Try it",
+          "text": "In the evening he does one practice exercise on the iPad and gets it wrong. Then right.",
           "shot": "ahmed/02-ipad",
           "device": "ipad",
-          "alt": "Practice on iPad"
+          "alt": "Try it: MasteryCap on iPad"
         },
         {
           "time": "20:00",
-          "title": "Records laptop",
-          "text": "Laptop records show what he finished — education, not a brokerage pitch dressed as a lesson.",
+          "title": "What is finished",
+          "text": "Records list the lessons he completed. Nothing is counted that he did not do.",
           "shot": "ahmed/03-mac",
           "device": "mac",
-          "alt": "Records"
+          "alt": "What is finished: MasteryCap on laptop"
         },
         {
           "time": "20:40",
-          "title": "School of money",
-          "text": "School of Money module on the laptop stays calm and factual; he notes questions for a human mentor later.",
+          "title": "School of Money",
+          "text": "A course on how money works, before any chart. Education, not advice.",
           "shot": "ahmed/04-mac",
           "device": "mac",
-          "alt": "Module"
+          "alt": "School of Money: MasteryCap on laptop"
         },
         {
           "time": "21:00",
-          "title": "Phone recap",
-          "text": "Phone Today recap before sleep. Roman Urdu first. Hustle culture never.",
+          "title": "Tomorrow is ready",
+          "text": "Today shows the next lesson, so he does not have to choose one tired.",
           "shot": "ahmed/05-iphone",
           "device": "iphone",
-          "alt": "Today"
-        }
-      ],
-      "before": [
-        {
-          "label": "Confused by English-only",
-          "value": "Often"
-        },
-        {
-          "label": "Practice log",
-          "value": "None"
-        }
-      ],
-      "after": [
-        {
-          "label": "Lessons done",
-          "value": "Campus"
-        },
-        {
-          "label": "Practice",
-          "value": "Logged"
+          "alt": "Tomorrow is ready: MasteryCap on iPhone"
         }
       ],
       "video": {
@@ -78,7 +58,7 @@
         "webm": "ahmed/story.webm",
         "vtt": "ahmed/story.vtt",
         "poster": "ahmed/poster.jpg",
-        "transcript": "Ahmed learns on phone, practices on iPad, records on laptop. Fictional."
+        "transcript": "Roman Urdu first. Ahmed opens Campus on the way to work and reads it in Roman Urdu. Try it. In the evening he does one practice exercise on the iPad and gets it wrong. Then right. What is finished. Records list the lessons he completed. Nothing is counted that he did not do. School of Money. A course on how money works, before any chart. Education, not advice. Tomorrow is ready. Today shows the next lesson, so he does not have to choose one tired."
       },
       "features_used": [
         "bilingual-tracks",
@@ -97,68 +77,48 @@
       "age": 35,
       "city": "Nairobi, Kenya",
       "goal": "Career switch into software basics",
-      "headline": "How Ruth practices without performative hustle",
-      "summary": "Ruth uses Campus on phone between shifts, iPad on weekends, laptop for HTTP lab.",
+      "headline": "How Ruth finishes one lesson at a time",
+      "summary": "Ruth is moving into software. One lesson before a shift, one lab at the weekend.",
       "day": [
         {
           "time": "07:00",
-          "title": "Lesson phone",
-          "text": "Before her shift Ruth opens Campus on the phone — one lesson, not twelve tutorial tabs she will never finish.",
+          "title": "One lesson",
+          "text": "Before her shift Ruth opens Campus and picks one lesson, not twelve tabs.",
           "shot": "ruth/01-iphone",
           "device": "iphone",
-          "alt": "Campus"
+          "alt": "One lesson: MasteryCap on iPhone"
         },
         {
           "time": "15:00",
-          "title": "Weekend iPad",
-          "text": "Weekend iPad practice is quiet on purpose; progress without performative hustle posts.",
+          "title": "Quiet practice",
+          "text": "On Saturday she practises on the iPad with the television off.",
           "shot": "ruth/02-ipad",
           "device": "ipad",
-          "alt": "Practice"
+          "alt": "Quiet practice: MasteryCap on iPad"
         },
         {
           "time": "21:00",
-          "title": "HTTP lab laptop",
-          "text": "Laptop HTTP lab finally gets a finished run; she logs it instead of promising “tomorrow.”",
+          "title": "Send a request",
+          "text": "The HTTP lab pretends to be a server on her own laptop. She sends a request and reads the answer.",
           "shot": "ruth/03-mac",
           "device": "mac",
-          "alt": "HTTP lab"
+          "alt": "Send a request: MasteryCap on laptop"
         },
         {
           "time": "21:45",
-          "title": "Records",
-          "text": "Records on the laptop show labs done — fewer tabs, more closure.",
+          "title": "Closed, not open",
+          "text": "Records show the lab as done. She closes the laptop.",
           "shot": "ruth/04-mac",
           "device": "mac",
-          "alt": "Records"
+          "alt": "Closed, not open: MasteryCap on laptop"
         },
         {
           "time": "22:00",
-          "title": "Phone",
-          "text": "Phone closes the day. Practice is quiet. That is fine.",
+          "title": "Next time",
+          "text": "Today keeps her place until Monday.",
           "shot": "ruth/05-iphone",
           "device": "iphone",
-          "alt": "Close"
-        }
-      ],
-      "before": [
-        {
-          "label": "Tutorial tabs forever",
-          "value": "12+"
-        },
-        {
-          "label": "Finished labs",
-          "value": "0"
-        }
-      ],
-      "after": [
-        {
-          "label": "Labs finished",
-          "value": "Logged"
-        },
-        {
-          "label": "Tabs",
-          "value": "Fewer"
+          "alt": "Next time: MasteryCap on iPhone"
         }
       ],
       "video": {
@@ -166,7 +126,7 @@
         "webm": "ruth/story.webm",
         "vtt": "ruth/story.vtt",
         "poster": "ruth/poster.jpg",
-        "transcript": "Ruth studies on phone, practices on iPad, labs on laptop. Fictional."
+        "transcript": "One lesson. Before her shift Ruth opens Campus and picks one lesson, not twelve tabs. Quiet practice. On Saturday she practises on the iPad with the television off. Send a request. The HTTP lab pretends to be a server on her own laptop. She sends a request and reads the answer. Closed, not open. Records show the lab as done. She closes the laptop. Next time. Today keeps her place until Monday."
       },
       "features_used": [
         "quizzes-practice",
@@ -185,67 +145,47 @@
       "city": "Karachi, Pakistan",
       "goal": "Teacher upskilling with progress she can see",
       "headline": "How Bilqees tracks progress between classes",
-      "summary": "Bilqees learns on phone, reviews on iPad after school, deep practice on laptop.",
+      "summary": "Bilqees teaches all day and learns in the minutes between.",
       "day": [
         {
           "time": "06:30",
-          "title": "Before school",
-          "text": "Before school Bilqees steals ten minutes of Campus on her phone — progress she can see, not a vague intention.",
+          "title": "Ten minutes",
+          "text": "Bilqees has ten minutes before school starts. One page of Campus fits.",
           "shot": "bilqees/01-iphone",
           "device": "iphone",
-          "alt": "Campus"
+          "alt": "Ten minutes: MasteryCap on iPhone"
         },
         {
           "time": "14:30",
-          "title": "iPad review",
-          "text": "After classes the iPad review catches what stuck; she bookmarks one idea for tomorrow’s stolen minute.",
+          "title": "What stuck",
+          "text": "In the afternoon a few practice questions show her what she remembers and what she does not.",
           "shot": "bilqees/02-ipad",
           "device": "ipad",
-          "alt": "Review"
+          "alt": "What stuck: MasteryCap on iPad"
         },
         {
           "time": "21:00",
-          "title": "Laptop practice",
-          "text": "Laptop practice block at night is short and real — depth over a performance of busyness.",
+          "title": "Go deeper",
+          "text": "At night she takes the longer exercise on the laptop.",
           "shot": "bilqees/03-mac",
           "device": "mac",
-          "alt": "Practice"
+          "alt": "Go deeper: MasteryCap on laptop"
         },
         {
           "time": "21:50",
-          "title": "Records",
-          "text": "Records on the laptop make the week visible; minutes used are logged, not romanticised.",
+          "title": "A visible week",
+          "text": "Records show this week in one list.",
           "shot": "bilqees/04-mac",
           "device": "mac",
-          "alt": "Records"
+          "alt": "A visible week: MasteryCap on laptop"
         },
         {
           "time": "22:10",
-          "title": "Phone",
-          "text": "Phone goodnight. Progress is a page, not a stage.",
+          "title": "A page, not a stage",
+          "text": "Today says what comes next. Nobody is watching, which helps.",
           "shot": "bilqees/05-iphone",
           "device": "iphone",
-          "alt": "Phone"
-        }
-      ],
-      "before": [
-        {
-          "label": "Progress felt invisible",
-          "value": "Yes"
-        },
-        {
-          "label": "Time to study",
-          "value": "Stolen minutes"
-        }
-      ],
-      "after": [
-        {
-          "label": "Progress visible",
-          "value": "Records"
-        },
-        {
-          "label": "Minutes used",
-          "value": "Logged"
+          "alt": "A page, not a stage: MasteryCap on iPhone"
         }
       ],
       "video": {
@@ -253,7 +193,7 @@
         "webm": "bilqees/story.webm",
         "vtt": "bilqees/story.vtt",
         "poster": "bilqees/poster.jpg",
-        "transcript": "Bilqees uses phone, iPad, and laptop across a school day. Fictional."
+        "transcript": "Ten minutes. Bilqees has ten minutes before school starts. One page of Campus fits. What stuck. In the afternoon a few practice questions show her what she remembers and what she does not. Go deeper. At night she takes the longer exercise on the laptop. A visible week. Records show this week in one list. A page, not a stage. Today says what comes next. Nobody is watching, which helps."
       },
       "features_used": [
         "bilingual-tracks",

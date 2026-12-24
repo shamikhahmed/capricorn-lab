@@ -53,26 +53,6 @@
           "alt": "Garage"
         }
       ],
-      "before": [
-        {
-          "label": "Missed services",
-          "value": "1 / year"
-        },
-        {
-          "label": "Fuel receipts",
-          "value": "Glovebox"
-        }
-      ],
-      "after": [
-        {
-          "label": "Services logged",
-          "value": "On time"
-        },
-        {
-          "label": "Fuel",
-          "value": "In app"
-        }
-      ],
       "video": {
         "mp4": "faisal/story.mp4",
         "webm": "faisal/story.webm",
@@ -143,26 +123,6 @@
           "alt": "Today"
         }
       ],
-      "before": [
-        {
-          "label": "MOT surprise",
-          "value": "Last year"
-        },
-        {
-          "label": "Charge log",
-          "value": "None"
-        }
-      ],
-      "after": [
-        {
-          "label": "MOT reminder",
-          "value": "30 days out"
-        },
-        {
-          "label": "Charges",
-          "value": "Logged"
-        }
-      ],
       "video": {
         "mp4": "sophie/story.mp4",
         "webm": "sophie/story.webm",
@@ -229,26 +189,6 @@
           "shot": "rashid/05-iphone",
           "device": "iphone",
           "alt": "Tomorrow"
-        }
-      ],
-      "before": [
-        {
-          "label": "Paper hunts",
-          "value": "Weekly"
-        },
-        {
-          "label": "Service gaps",
-          "value": "Common"
-        }
-      ],
-      "after": [
-        {
-          "label": "Papers found",
-          "value": "Seconds"
-        },
-        {
-          "label": "Service",
-          "value": "Scheduled"
         }
       ],
       "video": {

@@ -12,9 +12,9 @@ export function initDock({ onOpen }) {
   sysBtn.type = 'button';
   sysBtn.className = 'dock-item dock-item--sys';
   sysBtn.dataset.slug = 'system';
-  sysBtn.setAttribute('aria-label', 'About Capricorn');
+  sysBtn.setAttribute('aria-label', 'Browse Caps');
   sysBtn.innerHTML = `
-    <span class="dock-tip" aria-hidden="true">About Capricorn</span>
+    <span class="dock-tip" aria-hidden="true">Browse Caps</span>
     <div class="dock-icon dock-icon--sys">
       <img src="${SYSTEM.logo}" alt="" width="46" height="46">
     </div>
@@ -22,7 +22,7 @@ export function initDock({ onOpen }) {
   `;
   sysBtn.addEventListener('click', () => {
     sfx.dock();
-    document.dispatchEvent(new CustomEvent('cap:open-system', { detail: { action: 'about' } }));
+    document.dispatchEvent(new CustomEvent('cap:open-system', { detail: { action: 'apps' } }));
   });
   sysBtn.style.setProperty('--dock-i', '0');
   sysBtn.addEventListener('mouseenter', () => magnify(sysBtn, dockItems));
